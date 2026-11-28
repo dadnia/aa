@@ -5,42 +5,140 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: USA - 128ms
-    server: 37.19.198.244
+  - name: 🇯🇵_日本 (2) - 322ms
+    server: 149.22.87.240
     port: 443
     udp: true
     type: ss
     cipher: aes-128-gcm
     password: shadowsocks
-  - name: United+States - 102ms
-    server: 37.19.198.236
+  - name: 🇯🇵_日本 (3) - 325ms
+    server: 149.22.87.204
     port: 443
     udp: true
     type: ss
     cipher: aes-128-gcm
     password: shadowsocks
-  - name: Estados+Unidos - 59ms
+  - name: 🇯🇵_日本 (4) - 325ms
+    server: 149.22.87.241
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: 🇺🇸_美国 (2) - 77ms
+    server: 173.244.56.9
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: 🇨🇦_加拿大 - 104ms
+    server: 149.22.95.183
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: 🇺🇸_美国 (3) - 72ms
+    server: 173.244.56.6
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: 🇺🇸_美国 (4) - 135ms
+    server: 156.146.38.169
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: 🇺🇸_美国 (6) - 134ms
     server: 156.146.38.168
     port: 443
     udp: true
     type: ss
     cipher: aes-128-gcm
     password: shadowsocks
-  - name: United States/New York [GH:SoliSpirit/v2ray-configs] - 103ms
-    server: 37.19.198.243
+  - name: 🇺🇸_美国 (7) - 127ms
+    server: 156.146.38.170
     port: 443
     udp: true
     type: ss
     cipher: aes-128-gcm
     password: shadowsocks
-  - name: "United States/New York [GH:SoliSpirit/v2ray-configs] #2 - 96ms"
+  - name: 🇺🇸_美国 (9) - 213ms
+    server: 198.98.53.130
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: eDfN7SODQceIOmIAbtJJtK
+  - name: 🇺🇸_美国 (11) - 207ms
     server: 37.19.198.160
     port: 443
     udp: true
     type: ss
     cipher: aes-128-gcm
     password: shadowsocks
-  - name: "🏳[www.v2nodes.com] vless- #10 - 162ms"
+  - name: 🇺🇸_美国 (12) - 176ms
+    server: 108.181.88.2
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: 6yzcGxLalx0T
+  - name: 🇺🇸_美国 (13) - 202ms
+    server: 37.19.198.244
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: 🇺🇸_美国 (14) - 212ms
+    server: 38.99.82.34
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: TyWIy6paiFUX
+  - name: 🇺🇸_美国 (15) - 203ms
+    server: 37.19.198.243
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: 🇺🇸_美国 (16) - 203ms
+    server: 37.19.198.236
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: 🇺🇸_美国 (18) - 154ms
+    server: 67.220.73.247
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: DGjtV63aPW3E
+  - name: 🇨🇦_加拿大 (2) - 254ms
+    server: 134.195.198.163
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: PmCqK98WqhSC
+  - name: Canada - 255ms
+    server: 51.222.12.127
+    port: 445
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: zDNVedRFPQexG9v
+  - name: "🏳[www.v2nodes.com] vless- #11 - 114ms"
     server: 172.64.154.113
     port: 8443
     udp: true
@@ -55,64 +153,134 @@ proxies:
       path: /proxyip=ProxyIP.JP.CMLiussss.net
       headers:
         Host: freeceshi6.frii.site
-  - name: "🏳[www.v2nodes.com] ss- #1 - 164ms"
+  - name: 🏳[www.v2nodes.com] ss- - 236ms
     server: 51.222.141.125
     port: 445
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: zDNVedRFPQexG9v
-  - name: 🇬🇧[www.v2nodes.com] ss-GB-1616... - 346ms
-    server: 198.244.201.129
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇬🇧[www.v2nodes.com] ss-GB-1615... - 346ms
-    server: 142.202.51.22
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🏳[www.v2nodes.com] ss- #7 - 308ms"
-    server: 158.173.24.73
+  - name: United States/San Francisco [GH:MatinGhanbari/v2ray-conf] - 60ms
+    server: leviko-us4350.shopingggg.ir
     port: 443
     udp: true
-    type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1614... - 336ms
-    server: 151.241.19.36
-    port: 19999
+    type: vless
+    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+    tls: true
+    servername: freeceshi6.frii.site
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /proxyip
+      headers:
+        Host: freeceshi6.frii.site
+  - name: CA【高速节点：https://vip.a3f.xyz】34 - 292ms
+    server: www.shopify.com
+    port: 443
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1560... - 120ms
-    server: 15.204.233.41
-    port: 8882
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: US【高速节点：https://vip.a3f.xyz】35 - 287ms
+    server: 188.114.99.137
+    port: 443
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: CA【高速节点：https://vip.a3f.xyz】36 - 269ms
+    server: 172.67.190.164
+    port: 443
+    udp: true
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: CA【高速节点：https://vip.a3f.xyz】37 - 267ms
+    server: 172.64.145.93
+    port: 443
+    udp: true
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: CA【高速节点：https://vip.a3f.xyz】38 - 280ms
+    server: 104.18.42.163
+    port: 443
+    udp: true
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
 proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
-      - USA - 128ms
-      - United+States - 102ms
-      - Estados+Unidos - 59ms
-      - United States/New York [GH:SoliSpirit/v2ray-configs] - 103ms
-      - "United States/New York [GH:SoliSpirit/v2ray-configs] #2 - 96ms"
-      - "🏳[www.v2nodes.com] vless- #10 - 162ms"
-      - "🏳[www.v2nodes.com] ss- #1 - 164ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-1616... - 346ms
-      - 🇬🇧[www.v2nodes.com] ss-GB-1615... - 346ms
-      - "🏳[www.v2nodes.com] ss- #7 - 308ms"
-      - 🇳🇱[www.v2nodes.com] ss-NL-1614... - 336ms
-      - 🇺🇸[www.v2nodes.com] ss-US-1560... - 120ms
+      - 🇯🇵_日本 (2) - 322ms
+      - 🇯🇵_日本 (3) - 325ms
+      - 🇯🇵_日本 (4) - 325ms
+      - 🇺🇸_美国 (2) - 77ms
+      - 🇨🇦_加拿大 - 104ms
+      - 🇺🇸_美国 (3) - 72ms
+      - 🇺🇸_美国 (4) - 135ms
+      - 🇺🇸_美国 (6) - 134ms
+      - 🇺🇸_美国 (7) - 127ms
+      - 🇺🇸_美国 (9) - 213ms
+      - 🇺🇸_美国 (11) - 207ms
+      - 🇺🇸_美国 (12) - 176ms
+      - 🇺🇸_美国 (13) - 202ms
+      - 🇺🇸_美国 (14) - 212ms
+      - 🇺🇸_美国 (15) - 203ms
+      - 🇺🇸_美国 (16) - 203ms
+      - 🇺🇸_美国 (18) - 154ms
+      - 🇨🇦_加拿大 (2) - 254ms
+      - Canada - 255ms
+      - "🏳[www.v2nodes.com] vless- #11 - 114ms"
+      - 🏳[www.v2nodes.com] ss- - 236ms
+      - United States/San Francisco [GH:MatinGhanbari/v2ray-conf] - 60ms
+      - CA【高速节点：https://vip.a3f.xyz】34 - 292ms
+      - US【高速节点：https://vip.a3f.xyz】35 - 287ms
+      - CA【高速节点：https://vip.a3f.xyz】36 - 269ms
+      - CA【高速节点：https://vip.a3f.xyz】37 - 267ms
+      - CA【高速节点：https://vip.a3f.xyz】38 - 280ms
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -120,17 +288,32 @@ proxy-groups:
     type: select
     proxies:
       - Auto Select
-      - USA - 128ms
-      - United+States - 102ms
-      - Estados+Unidos - 59ms
-      - United States/New York [GH:SoliSpirit/v2ray-configs] - 103ms
-      - "United States/New York [GH:SoliSpirit/v2ray-configs] #2 - 96ms"
-      - "🏳[www.v2nodes.com] vless- #10 - 162ms"
-      - "🏳[www.v2nodes.com] ss- #1 - 164ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-1616... - 346ms
-      - 🇬🇧[www.v2nodes.com] ss-GB-1615... - 346ms
-      - "🏳[www.v2nodes.com] ss- #7 - 308ms"
-      - 🇳🇱[www.v2nodes.com] ss-NL-1614... - 336ms
-      - 🇺🇸[www.v2nodes.com] ss-US-1560... - 120ms
+      - 🇯🇵_日本 (2) - 322ms
+      - 🇯🇵_日本 (3) - 325ms
+      - 🇯🇵_日本 (4) - 325ms
+      - 🇺🇸_美国 (2) - 77ms
+      - 🇨🇦_加拿大 - 104ms
+      - 🇺🇸_美国 (3) - 72ms
+      - 🇺🇸_美国 (4) - 135ms
+      - 🇺🇸_美国 (6) - 134ms
+      - 🇺🇸_美国 (7) - 127ms
+      - 🇺🇸_美国 (9) - 213ms
+      - 🇺🇸_美国 (11) - 207ms
+      - 🇺🇸_美国 (12) - 176ms
+      - 🇺🇸_美国 (13) - 202ms
+      - 🇺🇸_美国 (14) - 212ms
+      - 🇺🇸_美国 (15) - 203ms
+      - 🇺🇸_美国 (16) - 203ms
+      - 🇺🇸_美国 (18) - 154ms
+      - 🇨🇦_加拿大 (2) - 254ms
+      - Canada - 255ms
+      - "🏳[www.v2nodes.com] vless- #11 - 114ms"
+      - 🏳[www.v2nodes.com] ss- - 236ms
+      - United States/San Francisco [GH:MatinGhanbari/v2ray-conf] - 60ms
+      - CA【高速节点：https://vip.a3f.xyz】34 - 292ms
+      - US【高速节点：https://vip.a3f.xyz】35 - 287ms
+      - CA【高速节点：https://vip.a3f.xyz】36 - 269ms
+      - CA【高速节点：https://vip.a3f.xyz】37 - 267ms
+      - CA【高速节点：https://vip.a3f.xyz】38 - 280ms
 rules:
   - MATCH,Proxy

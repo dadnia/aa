@@ -5,235 +5,155 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: 美国(购买账号:shop.tgaaaa.com - 95ms
-    server: 104.17.136.102
-    port: 2087
+  - name: 日本(购买账号:shop.tgaaaa.com - 343ms
+    server: 8.216.9.154
+    port: 5555
     udp: true
-    type: vless
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-    tls: true
-    servername: rezanoori4295.pages.dev
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: rezanoori4295.pages.dev
-  - name: 美国(购买账号:shop.tgaaaa.com - 133ms
-    server: 172.64.149.88
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 345ms
+    server: 8.209.199.75
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #2"
+    server: 8.216.4.158
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #3"
+    server: 8.216.10.204
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #4"
+    server: 47.74.17.125
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 341ms
+    server: 8.216.9.41
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 342ms
+    server: 8.216.8.135
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 348ms
+    server: 8.216.9.151
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 347ms
+    server: 8.216.17.52
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 344ms
+    server: 8.216.9.190
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 342ms #2"
+    server: 8.216.16.98
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #5"
+    server: 8.216.18.189
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 339ms
+    server: 8.216.8.185
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 🇺🇸_美国 (32) - 98ms
+    server: 47.77.239.41
     port: 443
     udp: true
     type: vless
-    uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+    uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
     tls: true
-    servername: top-e4s.pages.dev
-    network: ws
-    flow: ""
+    servername: 47.77.239.41
+    network: tcp
+    flow: xtls-rprx-vision
     skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: top-e4s.pages.dev
-  - name: 美国(购买账号:shop.tgaaaa.com - 88ms
-    server: 8.47.69.6
-    port: 2083
-    udp: true
-    type: vless
-    uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-    tls: true
-    servername: newwk1.f1w.de5.net
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: newwk1.f1w.de5.net
-  - name: 🇨🇦_加拿大 (4) - 68ms
+  - name: 🇨🇦_加拿大 (4) - 211ms
     server: 212.193.6.205
     port: 443
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
     password: qXOkXQ1RuWoCcruQEaeJ9u
-  - name: 🇦🇪_阿拉伯联合酋长国 (16) - 293ms
-    server: 89.125.151.127
+  - name: 🇺🇸_美国 (36) - 78ms
+    server: 166.88.186.70
     port: 443
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
-    password: 2RXtncRmxOCPnNJvr9E2Ko
-  - name: United+States - 85ms
-    server: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+    password: KGFBLxiBDjaCnq22ZXgQzF
+  - name: США - 201ms
+    server: 198.98.53.130
     port: 443
-    udp: true
-    type: vless
-    uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-    tls: true
-    servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  - name: United+Kingdom - 345ms
-    server: 82.38.31.212
-    port: 8080
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: United+Kingdom - 313ms
-    server: 141.98.101.181
-    port: 443
-    udp: true
-    type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: United States - 260ms
-    server: 129.146.77.248
-    port: 39495
+    password: eDfN7SODQceIOmIAbtJJtK
+  - name: United States - 196ms
+    server: 38.91.107.49
+    port: 18000
     udp: true
     type: vmess
-    uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
     alterId: 0
     cipher: auto
     tls: false
-    network: ws
+    network: raw
     skip-cert-verify: true
-    ws-opts:
-      path: /cctv13.m3u8
-      headers:
-        Host: 129.146.77.248
-  - name: 🇺🇸US_2|2.7MB/s - 107ms
-    server: 104.19.52.70
-    port: 8443
-    udp: true
-    type: vless
-    uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-    tls: true
-    servername: edge-fef90023.pages.dev
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: edge-fef90023.pages.dev
-  - name: Reino+Unido - 350ms
-    server: 82.38.31.215
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: Reino+Unido - 349ms
-    server: 82.38.31.187
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: Британия - 344ms
-    server: 82.38.31.192
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: Royaume-Uni - 350ms
-    server: 82.38.31.210
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: United+Kingdom - 326ms
-    server: 82.38.31.156
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-  - name: 🇸🇬[www.v2nodes.com] vless-SG-3... - 81ms
-    server: 104.18.109.147
-    port: 2052
-    udp: true
-    type: vless
-    uuid: c29d39bd-92a4-45db-bb61-56013998617c
-    tls: false
-    servername: 104.18.109.147
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /Telegram-XV2ry2?ed=2048
-      headers:
-        Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 67ms"
-    server: 104.26.13.31
-    port: 8080
-    udp: true
-    type: vless
-    uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-    tls: false
-    servername: ip.sb
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-  - name: 🇸🇬[www.v2nodes.com] vless-SG-2... - 133ms
-    server: 172.67.74.177
-    port: 2083
-    udp: true
-    type: vless
-    uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-    tls: true
-    servername: edge.yzkvm.top
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /fp=chrome
-      headers:
-        Host: edge.yzkvm.top
-  - name: "🏳[www.v2nodes.com] vless- #8 - 192ms"
-    server: www.visa.com
-    port: 2083
-    udp: true
-    type: vless
-    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-    tls: true
-    servername: v4-77j.pages.dev
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /fp=chrome
-      headers:
-        Host: v4-77j.pages.dev
-  - name: 🇺🇸[www.v2nodes.com] vless-US-1... - 270ms
-    server: 144.34.171.49
+  - name: United States/Reston [GH:SoliSpirit/v2ray-configs] - 219ms
+    server: 15.204.247.244
     port: 443
     udp: true
-    type: vless
-    uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
-    tls: true
-    servername: vpn.pokertool.site
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /ws-70a22f9c78d4cfa9
-      headers:
-        Host: vpn.pokertool.site
-  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #1 - 245ms"
+    type: ss
+    cipher: aes-256-gcm
+    password: pKEW8JPByTVTLtM
+  - name: United States/Chicago [TG] - 176ms
+    server: 67.220.73.247
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: DGjtV63aPW3E
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #4 - 94ms"
     server: 199.102.217.41
     port: 443
     udp: true
@@ -244,253 +164,127 @@ proxies:
     network: tcp
     flow: ""
     skip-cert-verify: true
-  - name: 🇨🇦[www.v2nodes.com] ss-CA-1557... - 106ms
-    server: 51.222.136.236
-    port: 8882
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
-  - name: 🇫🇷[www.v2nodes.com] ss-FR-1616... - 335ms
-    server: 23.162.152.22
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇫🇷[www.v2nodes.com] ss-FR-1615... - 350ms
-    server: 38.109.228.110
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇫🇷[www.v2nodes.com] ss-FR-1615... #3 - 341ms"
-    server: 167.17.64.175
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇫🇷[www.v2nodes.com] ss-FR-1615... #4 - 331ms"
-    server: 167.17.64.22
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🏳[www.v2nodes.com] ss- #2 - 301ms"
-    server: 198.244.201.129
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇬🇧[www.v2nodes.com] ss-GB-1616... - 298ms
-    server: 198.244.202.215
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1615... #1 - 321ms"
-    server: 38.114.120.221
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇬🇧[www.v2nodes.com] ss-GB-1602... - 315ms
-    server: 185.176.206.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇬🇧[www.v2nodes.com] ss-GB-8004... - 326ms
-    server: 141.98.101.178
+  - name: "🇺🇸 美国 | USA #12 - 180ms"
+    server: 43.110.53.59
     port: 443
     udp: true
     type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1614... - 306ms
-    server: 151.241.19.36
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 314ms"
-    server: 151.241.19.29
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1564... - 348ms
-    server: 82.38.31.46
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-  - name: "🏳[www.v2nodes.com] ss- #4 - 338ms"
-    server: 82.38.31.162
-    port: 443
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-  - name: "🏳[www.v2nodes.com] ss- #5 - 339ms"
-    server: 82.38.31.181
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: 🏳[www.v2nodes.com] trojan- - 215ms
-    server: 104.18.35.86
-    port: 2096
-    udp: true
-    type: trojan
-    password: "123456"
-    sni: 321dfbc6.uir-9i6.pages.dev
-    network: ws
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: 321dfbc6.uir-9i6.pages.dev
-  - name: Seychelles [GH:Pawdroid/Free-servers] - 111ms
-    server: 154.211.8.227
-    port: 2087
-    udp: true
-    type: vless
-    uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-    tls: true
-    servername: proxy-34l.pages.dev
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: proxy-34l.pages.dev
-  - name: United States/Phoenix [TG] - 155ms
-    server: 173.244.56.9
-    port: 443
-    udp: true
-    type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: United States/Phoenix [GH:SoliSpirit/v2ray-configs] - 158ms
-    server: 173.244.56.6
-    port: 443
-    udp: true
-    type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1616... - 117ms
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: 🇺🇸[www.v2nodes.com] ss-US-1616... - 173ms
     server: 38.91.107.188
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🏳[www.v2nodes.com] vless- #10 - 109ms"
-    server: 789156.xyz
+  - name: US【高速节点：https://vip.a3f.xyz】6 - 263ms
+    server: 188.114.99.137
     port: 443
     udp: true
-    type: vless
-    uuid: 5f11c240-89df-494c-9c81-8b619023bb58
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
     tls: true
-    servername: 789156.xyz
     network: ws
-    flow: ""
     skip-cert-verify: true
     ws-opts:
-      path: /fp=chromefp=chromesecurity=tls
+      path: /hls/cctv5phd.m3u8
       headers:
-        Host: 789156.xyz
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1616... - 155ms
-    server: 23.150.152.38
-    port: 19999
+        Host: guanwang.awsno.com
+  - name: US【高速节点：https://vip.a3f.xyz】7 - 314ms
+    server: 172.64.145.93
+    port: 443
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1615... - 194ms
-    server: 137.184.89.151
-    port: 19999
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: US【高速节点：https://vip.a3f.xyz】8 - 275ms
+    server: www.shopify.com
+    port: 443
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1615... #1 - 42ms"
-    server: 38.128.66.32
-    port: 19999
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: US【高速节点：https://vip.a3f.xyz】9 - 264ms
+    server: 104.18.42.163
+    port: 443
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1612... - 86ms
-    server: 138.197.89.234
-    port: 28960
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: US【高速节点：https://vip.a3f.xyz】32 - 328ms
+    server: 172.67.190.164
+    port: 443
     udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: DZRy4Q3QH0jUGfKFl2jDCZ
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
 proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
-      - 美国(购买账号:shop.tgaaaa.com - 95ms
-      - 美国(购买账号:shop.tgaaaa.com - 133ms
-      - 美国(购买账号:shop.tgaaaa.com - 88ms
-      - 🇨🇦_加拿大 (4) - 68ms
-      - 🇦🇪_阿拉伯联合酋长国 (16) - 293ms
-      - United+States - 85ms
-      - United+Kingdom - 345ms
-      - United+Kingdom - 313ms
-      - United States - 260ms
-      - 🇺🇸US_2|2.7MB/s - 107ms
-      - Reino+Unido - 350ms
-      - Reino+Unido - 349ms
-      - Британия - 344ms
-      - Royaume-Uni - 350ms
-      - United+Kingdom - 326ms
-      - 🇸🇬[www.v2nodes.com] vless-SG-3... - 81ms
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 67ms"
-      - 🇸🇬[www.v2nodes.com] vless-SG-2... - 133ms
-      - "🏳[www.v2nodes.com] vless- #8 - 192ms"
-      - 🇺🇸[www.v2nodes.com] vless-US-1... - 270ms
-      - "🇺🇸[www.v2nodes.com] vless-US-1... #1 - 245ms"
-      - 🇨🇦[www.v2nodes.com] ss-CA-1557... - 106ms
-      - 🇫🇷[www.v2nodes.com] ss-FR-1616... - 335ms
-      - 🇫🇷[www.v2nodes.com] ss-FR-1615... - 350ms
-      - "🇫🇷[www.v2nodes.com] ss-FR-1615... #3 - 341ms"
-      - "🇫🇷[www.v2nodes.com] ss-FR-1615... #4 - 331ms"
-      - "🏳[www.v2nodes.com] ss- #2 - 301ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-1616... - 298ms
-      - "🇬🇧[www.v2nodes.com] ss-GB-1615... #1 - 321ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-1602... - 315ms
-      - 🇬🇧[www.v2nodes.com] ss-GB-8004... - 326ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1614... - 306ms
-      - "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 314ms"
-      - 🇳🇱[www.v2nodes.com] ss-NL-1564... - 348ms
-      - "🏳[www.v2nodes.com] ss- #4 - 338ms"
-      - "🏳[www.v2nodes.com] ss- #5 - 339ms"
-      - 🏳[www.v2nodes.com] trojan- - 215ms
-      - Seychelles [GH:Pawdroid/Free-servers] - 111ms
-      - United States/Phoenix [TG] - 155ms
-      - United States/Phoenix [GH:SoliSpirit/v2ray-configs] - 158ms
-      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 117ms
-      - "🏳[www.v2nodes.com] vless- #10 - 109ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 155ms
-      - 🇺🇸[www.v2nodes.com] ss-US-1615... - 194ms
-      - "🇺🇸[www.v2nodes.com] ss-US-1615... #1 - 42ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1612... - 86ms
+      - 日本(购买账号:shop.tgaaaa.com - 343ms
+      - 日本(购买账号:shop.tgaaaa.com - 345ms
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #3"
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #4"
+      - 日本(购买账号:shop.tgaaaa.com - 341ms
+      - 日本(购买账号:shop.tgaaaa.com - 342ms
+      - 日本(购买账号:shop.tgaaaa.com - 348ms
+      - 日本(购买账号:shop.tgaaaa.com - 347ms
+      - 日本(购买账号:shop.tgaaaa.com - 344ms
+      - "日本(购买账号:shop.tgaaaa.com - 342ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #5"
+      - 日本(购买账号:shop.tgaaaa.com - 339ms
+      - 🇺🇸_美国 (32) - 98ms
+      - 🇨🇦_加拿大 (4) - 211ms
+      - 🇺🇸_美国 (36) - 78ms
+      - США - 201ms
+      - United States - 196ms
+      - United States/Reston [GH:SoliSpirit/v2ray-configs] - 219ms
+      - United States/Chicago [TG] - 176ms
+      - "🇺🇸[www.v2nodes.com] vless-US-1... #4 - 94ms"
+      - "🇺🇸 美国 | USA #12 - 180ms"
+      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 173ms
+      - US【高速节点：https://vip.a3f.xyz】6 - 263ms
+      - US【高速节点：https://vip.a3f.xyz】7 - 314ms
+      - US【高速节点：https://vip.a3f.xyz】8 - 275ms
+      - US【高速节点：https://vip.a3f.xyz】9 - 264ms
+      - US【高速节点：https://vip.a3f.xyz】32 - 328ms
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -498,51 +292,33 @@ proxy-groups:
     type: select
     proxies:
       - Auto Select
-      - 美国(购买账号:shop.tgaaaa.com - 95ms
-      - 美国(购买账号:shop.tgaaaa.com - 133ms
-      - 美国(购买账号:shop.tgaaaa.com - 88ms
-      - 🇨🇦_加拿大 (4) - 68ms
-      - 🇦🇪_阿拉伯联合酋长国 (16) - 293ms
-      - United+States - 85ms
-      - United+Kingdom - 345ms
-      - United+Kingdom - 313ms
-      - United States - 260ms
-      - 🇺🇸US_2|2.7MB/s - 107ms
-      - Reino+Unido - 350ms
-      - Reino+Unido - 349ms
-      - Британия - 344ms
-      - Royaume-Uni - 350ms
-      - United+Kingdom - 326ms
-      - 🇸🇬[www.v2nodes.com] vless-SG-3... - 81ms
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 67ms"
-      - 🇸🇬[www.v2nodes.com] vless-SG-2... - 133ms
-      - "🏳[www.v2nodes.com] vless- #8 - 192ms"
-      - 🇺🇸[www.v2nodes.com] vless-US-1... - 270ms
-      - "🇺🇸[www.v2nodes.com] vless-US-1... #1 - 245ms"
-      - 🇨🇦[www.v2nodes.com] ss-CA-1557... - 106ms
-      - 🇫🇷[www.v2nodes.com] ss-FR-1616... - 335ms
-      - 🇫🇷[www.v2nodes.com] ss-FR-1615... - 350ms
-      - "🇫🇷[www.v2nodes.com] ss-FR-1615... #3 - 341ms"
-      - "🇫🇷[www.v2nodes.com] ss-FR-1615... #4 - 331ms"
-      - "🏳[www.v2nodes.com] ss- #2 - 301ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-1616... - 298ms
-      - "🇬🇧[www.v2nodes.com] ss-GB-1615... #1 - 321ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-1602... - 315ms
-      - 🇬🇧[www.v2nodes.com] ss-GB-8004... - 326ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1614... - 306ms
-      - "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 314ms"
-      - 🇳🇱[www.v2nodes.com] ss-NL-1564... - 348ms
-      - "🏳[www.v2nodes.com] ss- #4 - 338ms"
-      - "🏳[www.v2nodes.com] ss- #5 - 339ms"
-      - 🏳[www.v2nodes.com] trojan- - 215ms
-      - Seychelles [GH:Pawdroid/Free-servers] - 111ms
-      - United States/Phoenix [TG] - 155ms
-      - United States/Phoenix [GH:SoliSpirit/v2ray-configs] - 158ms
-      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 117ms
-      - "🏳[www.v2nodes.com] vless- #10 - 109ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 155ms
-      - 🇺🇸[www.v2nodes.com] ss-US-1615... - 194ms
-      - "🇺🇸[www.v2nodes.com] ss-US-1615... #1 - 42ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1612... - 86ms
+      - 日本(购买账号:shop.tgaaaa.com - 343ms
+      - 日本(购买账号:shop.tgaaaa.com - 345ms
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #3"
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #4"
+      - 日本(购买账号:shop.tgaaaa.com - 341ms
+      - 日本(购买账号:shop.tgaaaa.com - 342ms
+      - 日本(购买账号:shop.tgaaaa.com - 348ms
+      - 日本(购买账号:shop.tgaaaa.com - 347ms
+      - 日本(购买账号:shop.tgaaaa.com - 344ms
+      - "日本(购买账号:shop.tgaaaa.com - 342ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #5"
+      - 日本(购买账号:shop.tgaaaa.com - 339ms
+      - 🇺🇸_美国 (32) - 98ms
+      - 🇨🇦_加拿大 (4) - 211ms
+      - 🇺🇸_美国 (36) - 78ms
+      - США - 201ms
+      - United States - 196ms
+      - United States/Reston [GH:SoliSpirit/v2ray-configs] - 219ms
+      - United States/Chicago [TG] - 176ms
+      - "🇺🇸[www.v2nodes.com] vless-US-1... #4 - 94ms"
+      - "🇺🇸 美国 | USA #12 - 180ms"
+      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 173ms
+      - US【高速节点：https://vip.a3f.xyz】6 - 263ms
+      - US【高速节点：https://vip.a3f.xyz】7 - 314ms
+      - US【高速节点：https://vip.a3f.xyz】8 - 275ms
+      - US【高速节点：https://vip.a3f.xyz】9 - 264ms
+      - US【高速节点：https://vip.a3f.xyz】32 - 328ms
 rules:
   - MATCH,Proxy

@@ -6,209 +6,379 @@ log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
   - name: 日本(购买账号:shop.tgaaaa.com - 343ms
-    server: 8.216.9.154
+    server: 8.216.18.173
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
   - name: 日本(购买账号:shop.tgaaaa.com - 345ms
-    server: 8.209.199.75
+    server: 8.209.236.164
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
-  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #2"
-    server: 8.216.4.158
+  - name: 日本(购买账号:shop.tgaaaa.com - 346ms
+    server: 47.74.9.21
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
-  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #3"
-    server: 8.216.10.204
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #4"
-    server: 47.74.17.125
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: 日本(购买账号:shop.tgaaaa.com - 341ms
-    server: 8.216.9.41
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: 日本(购买账号:shop.tgaaaa.com - 342ms
-    server: 8.216.8.135
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: 日本(购买账号:shop.tgaaaa.com - 348ms
-    server: 8.216.9.151
+  - name: 日本(购买账号:shop.tgaaaa.com - 350ms
+    server: 47.74.27.11
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
   - name: 日本(购买账号:shop.tgaaaa.com - 347ms
-    server: 8.216.17.52
+    server: 8.209.199.75
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 343ms #2"
+    server: 47.91.2.13
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 343ms #3"
+    server: 8.216.15.30
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 348ms
+    server: 8.216.10.204
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 346ms #2"
+    server: 8.209.196.11
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 341ms
+    server: 47.74.0.207
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
   - name: 日本(购买账号:shop.tgaaaa.com - 344ms
+    server: 8.209.222.150
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 344ms #2"
+    server: 8.209.198.176
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 344ms #3"
+    server: 8.216.8.135
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 日本(购买账号:shop.tgaaaa.com - 342ms
+    server: 8.216.17.86
+    port: 6666
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 344ms #4"
+    server: 8.216.14.94
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 343ms #4"
+    server: 8.216.9.151
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 341ms #2"
+    server: 8.216.17.52
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 341ms #3"
+    server: 8.209.245.25
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #2"
     server: 8.216.9.190
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 347ms #2"
+    server: 8.216.15.46
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 344ms #5"
+    server: 47.245.32.129
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "日本(购买账号:shop.tgaaaa.com - 348ms #2"
+    server: 8.216.9.15
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
   - name: "日本(购买账号:shop.tgaaaa.com - 342ms #2"
-    server: 8.216.16.98
+    server: 8.216.1.127
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
-  - name: "日本(购买账号:shop.tgaaaa.com - 345ms #5"
-    server: 8.216.18.189
+  - name: "日本(购买账号:shop.tgaaaa.com - 344ms #6"
+    server: 8.216.0.168
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
-  - name: 日本(购买账号:shop.tgaaaa.com - 339ms
-    server: 8.216.8.185
+  - name: "日本(购买账号:shop.tgaaaa.com - 342ms #3"
+    server: 8.216.8.176
     port: 5555
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: "123456"
-  - name: 🇺🇸_美国 (32) - 98ms
-    server: 47.77.239.41
+  - name: "日本(购买账号:shop.tgaaaa.com - 344ms #7"
+    server: 47.91.15.175
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 美国(购买账号:shop.tgaaaa.com - 290ms
+    server: 179.255.137.204
+    port: 8443
+    udp: true
+    type: vless
+    uuid: b69cf773-da16-486e-afce-a45b94f998b3
+    tls: true
+    servername: senflarelink-node-xfcyh2.pages.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /
+      headers:
+        Host: senflarelink-node-xfcyh2.pages.dev
+  - name: 美国(购买账号:shop.tgaaaa.com - 112ms
+    server: 172.64.149.88
     port: 443
     udp: true
     type: vless
-    uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
+    uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
     tls: true
-    servername: 47.77.239.41
-    network: tcp
-    flow: xtls-rprx-vision
+    servername: top-e4s.pages.dev
+    network: ws
+    flow: ""
     skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (4) - 211ms
-    server: 212.193.6.205
+    ws-opts:
+      path: /
+      headers:
+        Host: top-e4s.pages.dev
+  - name: 🇺🇸_美国 (16) - 82ms
+    server: 204.28.128.85
     port: 443
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: qXOkXQ1RuWoCcruQEaeJ9u
-  - name: 🇺🇸_美国 (36) - 78ms
-    server: 166.88.186.70
-    port: 443
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: KGFBLxiBDjaCnq22ZXgQzF
-  - name: США - 201ms
-    server: 198.98.53.130
-    port: 443
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: eDfN7SODQceIOmIAbtJJtK
-  - name: United States - 196ms
-    server: 38.91.107.49
-    port: 18000
     udp: true
     type: vmess
-    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    uuid: ee716238-0808-4db5-a6be-145dab475114
     alterId: 0
     cipher: auto
-    tls: false
-    network: raw
+    tls: true
+    network: ws
     skip-cert-verify: true
-  - name: United States/Reston [GH:SoliSpirit/v2ray-configs] - 219ms
-    server: 15.204.247.244
+    ws-opts:
+      path: /linkvws
+      headers:
+        Host: 204.28.128.85
+  - name: 🇺🇸_美国 (13) - 74ms
+    server: 176.122.173.224
     port: 443
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: pKEW8JPByTVTLtM
-  - name: United States/Chicago [TG] - 176ms
+    type: trojan
+    password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
+    sni: 176.122.173.224
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸_美国 (18) - 173ms
     server: 67.220.73.247
     port: 443
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
     password: DGjtV63aPW3E
-  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #4 - 94ms"
-    server: 199.102.217.41
+  - name: vless-104.17.28.83 - 154ms
+    server: 104.17.28.83
+    port: 2087
+    udp: true
+    type: vless
+    uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
+    tls: true
+    servername: whitecreeper.pages.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /proxyip=ProxyIP.SG.CMLiussss.Net
+      headers:
+        Host: whitecreeper.pages.dev
+  - name: United+States - 163ms
+    server: courses.mftplus.qzz.io
+    port: 2096
+    udp: true
+    type: vless
+    uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+    tls: true
+    servername: courses.mftplus.qzz.io
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+      headers:
+        Host: courses.mftplus.qzz.io
+  - name: United States/Reston [GH:SoliSpirit/v2ray-configs] - 210ms
+    server: 15.204.247.244
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: pKEW8JPByTVTLtM
+  - name: Malaysia - 170ms
+    server: 8.39.125.213
     port: 443
     udp: true
     type: vless
-    uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
+    uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
     tls: true
-    servername: www.microsoft.com
-    network: tcp
+    servername: whitecreeper.pages.dev
+    network: ws
     flow: ""
     skip-cert-verify: true
-  - name: "🇺🇸 美国 | USA #12 - 180ms"
+    ws-opts:
+      path: /proxyip=ProxyIP.SG.CMLiussss.Net
+      headers:
+        Host: whitecreeper.pages.dev
+  - name: 🇺🇸238789 | ⚡️Telegram = t.me/S... - 101ms
+    server: 107.174.40.74
+    port: 443
+    udp: true
+    type: hysteria2
+    password: aeMYG6D9j9a9WwKELztMbmoo
+    sni: www.microsoft.com
+    skip-cert-verify: true
+  - name: "🏳[www.v2nodes.com] vless- #13 - 140ms"
+    server: www.visa.com
+    port: 2083
+    udp: true
+    type: vless
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+    tls: true
+    servername: v4-77j.pages.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /fp=chrome
+      headers:
+        Host: v4-77j.pages.dev
+  - name: 🇨🇦[www.v2nodes.com] ss-CA-1557... - 326ms
+    server: 51.222.136.236
+    port: 8882
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: kDWvXYZoTBcGkC4
+  - name: 🏳[www.v2nodes.com] trojan- - 156ms
+    server: 104.18.35.86
+    port: 2096
+    udp: true
+    type: trojan
+    password: "123456"
+    sni: 321dfbc6.uir-9i6.pages.dev
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /
+      headers:
+        Host: 321dfbc6.uir-9i6.pages.dev
+  - name: "🇸🇬[www.v2nodes.com] trojan-SG #1 - 121ms"
+    server: www.wto.org
+    port: 8443
+    udp: true
+    type: trojan
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    sni: jiangjc.pages.dev
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /
+      headers:
+        Host: jiangjc.pages.dev
+  - name: 🇳🇱NL_1|1.3MB/s - 94ms
+    server: 188.114.98.0
+    port: 443
+    udp: true
+    type: vless
+    uuid: b69cf773-da16-486e-afce-a45b94f998b3
+    tls: true
+    servername: senflarelink-node-7uv.pages.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /flow=fp=unsafe
+      headers:
+        Host: senflarelink-node-7uv.pages.dev
+  - name: "🇺🇸 美国 | USA #12 - 226ms"
     server: 43.110.53.59
     port: 443
     udp: true
     type: ss
     cipher: aes-256-cfb
     password: amazonskr05
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1616... - 173ms
-    server: 38.91.107.188
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: US【高速节点：https://vip.a3f.xyz】6 - 263ms
-    server: 188.114.99.137
-    port: 443
-    udp: true
-    type: vmess
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    skip-cert-verify: true
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: US【高速节点：https://vip.a3f.xyz】7 - 314ms
-    server: 172.64.145.93
-    port: 443
-    udp: true
-    type: vmess
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: ws
-    skip-cert-verify: true
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: US【高速节点：https://vip.a3f.xyz】8 - 275ms
+  - name: US【高速节点：https://vip.a3f.xyz】38 - 219ms
     server: www.shopify.com
     port: 443
     udp: true
@@ -223,7 +393,22 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-  - name: US【高速节点：https://vip.a3f.xyz】9 - 264ms
+  - name: US【高速节点：https://vip.a3f.xyz】39 - 220ms
+    server: 188.114.99.137
+    port: 443
+    udp: true
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: US【高速节点：https://vip.a3f.xyz】40 - 217ms
     server: 104.18.42.163
     port: 443
     udp: true
@@ -238,7 +423,22 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-  - name: US【高速节点：https://vip.a3f.xyz】32 - 328ms
+  - name: US【高速节点：https://vip.a3f.xyz】41 - 212ms
+    server: 172.64.145.93
+    port: 443
+    udp: true
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: US【高速节点：https://vip.a3f.xyz】42 - 273ms
     server: 172.67.190.164
     port: 443
     udp: true
@@ -259,32 +459,51 @@ proxy-groups:
     proxies:
       - 日本(购买账号:shop.tgaaaa.com - 343ms
       - 日本(购买账号:shop.tgaaaa.com - 345ms
-      - "日本(购买账号:shop.tgaaaa.com - 345ms #2"
-      - "日本(购买账号:shop.tgaaaa.com - 345ms #3"
-      - "日本(购买账号:shop.tgaaaa.com - 345ms #4"
-      - 日本(购买账号:shop.tgaaaa.com - 341ms
-      - 日本(购买账号:shop.tgaaaa.com - 342ms
-      - 日本(购买账号:shop.tgaaaa.com - 348ms
+      - 日本(购买账号:shop.tgaaaa.com - 346ms
+      - 日本(购买账号:shop.tgaaaa.com - 350ms
       - 日本(购买账号:shop.tgaaaa.com - 347ms
+      - "日本(购买账号:shop.tgaaaa.com - 343ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 343ms #3"
+      - 日本(购买账号:shop.tgaaaa.com - 348ms
+      - "日本(购买账号:shop.tgaaaa.com - 346ms #2"
+      - 日本(购买账号:shop.tgaaaa.com - 341ms
       - 日本(购买账号:shop.tgaaaa.com - 344ms
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #3"
+      - 日本(购买账号:shop.tgaaaa.com - 342ms
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #4"
+      - "日本(购买账号:shop.tgaaaa.com - 343ms #4"
+      - "日本(购买账号:shop.tgaaaa.com - 341ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 341ms #3"
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 347ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #5"
+      - "日本(购买账号:shop.tgaaaa.com - 348ms #2"
       - "日本(购买账号:shop.tgaaaa.com - 342ms #2"
-      - "日本(购买账号:shop.tgaaaa.com - 345ms #5"
-      - 日本(购买账号:shop.tgaaaa.com - 339ms
-      - 🇺🇸_美国 (32) - 98ms
-      - 🇨🇦_加拿大 (4) - 211ms
-      - 🇺🇸_美国 (36) - 78ms
-      - США - 201ms
-      - United States - 196ms
-      - United States/Reston [GH:SoliSpirit/v2ray-configs] - 219ms
-      - United States/Chicago [TG] - 176ms
-      - "🇺🇸[www.v2nodes.com] vless-US-1... #4 - 94ms"
-      - "🇺🇸 美国 | USA #12 - 180ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 173ms
-      - US【高速节点：https://vip.a3f.xyz】6 - 263ms
-      - US【高速节点：https://vip.a3f.xyz】7 - 314ms
-      - US【高速节点：https://vip.a3f.xyz】8 - 275ms
-      - US【高速节点：https://vip.a3f.xyz】9 - 264ms
-      - US【高速节点：https://vip.a3f.xyz】32 - 328ms
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #6"
+      - "日本(购买账号:shop.tgaaaa.com - 342ms #3"
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #7"
+      - 美国(购买账号:shop.tgaaaa.com - 290ms
+      - 美国(购买账号:shop.tgaaaa.com - 112ms
+      - 🇺🇸_美国 (16) - 82ms
+      - 🇺🇸_美国 (13) - 74ms
+      - 🇺🇸_美国 (18) - 173ms
+      - vless-104.17.28.83 - 154ms
+      - United+States - 163ms
+      - United States/Reston [GH:SoliSpirit/v2ray-configs] - 210ms
+      - Malaysia - 170ms
+      - 🇺🇸238789 | ⚡️Telegram = t.me/S... - 101ms
+      - "🏳[www.v2nodes.com] vless- #13 - 140ms"
+      - 🇨🇦[www.v2nodes.com] ss-CA-1557... - 326ms
+      - 🏳[www.v2nodes.com] trojan- - 156ms
+      - "🇸🇬[www.v2nodes.com] trojan-SG #1 - 121ms"
+      - 🇳🇱NL_1|1.3MB/s - 94ms
+      - "🇺🇸 美国 | USA #12 - 226ms"
+      - US【高速节点：https://vip.a3f.xyz】38 - 219ms
+      - US【高速节点：https://vip.a3f.xyz】39 - 220ms
+      - US【高速节点：https://vip.a3f.xyz】40 - 217ms
+      - US【高速节点：https://vip.a3f.xyz】41 - 212ms
+      - US【高速节点：https://vip.a3f.xyz】42 - 273ms
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -294,31 +513,50 @@ proxy-groups:
       - Auto Select
       - 日本(购买账号:shop.tgaaaa.com - 343ms
       - 日本(购买账号:shop.tgaaaa.com - 345ms
-      - "日本(购买账号:shop.tgaaaa.com - 345ms #2"
-      - "日本(购买账号:shop.tgaaaa.com - 345ms #3"
-      - "日本(购买账号:shop.tgaaaa.com - 345ms #4"
-      - 日本(购买账号:shop.tgaaaa.com - 341ms
-      - 日本(购买账号:shop.tgaaaa.com - 342ms
-      - 日本(购买账号:shop.tgaaaa.com - 348ms
+      - 日本(购买账号:shop.tgaaaa.com - 346ms
+      - 日本(购买账号:shop.tgaaaa.com - 350ms
       - 日本(购买账号:shop.tgaaaa.com - 347ms
+      - "日本(购买账号:shop.tgaaaa.com - 343ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 343ms #3"
+      - 日本(购买账号:shop.tgaaaa.com - 348ms
+      - "日本(购买账号:shop.tgaaaa.com - 346ms #2"
+      - 日本(购买账号:shop.tgaaaa.com - 341ms
       - 日本(购买账号:shop.tgaaaa.com - 344ms
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #3"
+      - 日本(购买账号:shop.tgaaaa.com - 342ms
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #4"
+      - "日本(购买账号:shop.tgaaaa.com - 343ms #4"
+      - "日本(购买账号:shop.tgaaaa.com - 341ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 341ms #3"
+      - "日本(购买账号:shop.tgaaaa.com - 345ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 347ms #2"
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #5"
+      - "日本(购买账号:shop.tgaaaa.com - 348ms #2"
       - "日本(购买账号:shop.tgaaaa.com - 342ms #2"
-      - "日本(购买账号:shop.tgaaaa.com - 345ms #5"
-      - 日本(购买账号:shop.tgaaaa.com - 339ms
-      - 🇺🇸_美国 (32) - 98ms
-      - 🇨🇦_加拿大 (4) - 211ms
-      - 🇺🇸_美国 (36) - 78ms
-      - США - 201ms
-      - United States - 196ms
-      - United States/Reston [GH:SoliSpirit/v2ray-configs] - 219ms
-      - United States/Chicago [TG] - 176ms
-      - "🇺🇸[www.v2nodes.com] vless-US-1... #4 - 94ms"
-      - "🇺🇸 美国 | USA #12 - 180ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 173ms
-      - US【高速节点：https://vip.a3f.xyz】6 - 263ms
-      - US【高速节点：https://vip.a3f.xyz】7 - 314ms
-      - US【高速节点：https://vip.a3f.xyz】8 - 275ms
-      - US【高速节点：https://vip.a3f.xyz】9 - 264ms
-      - US【高速节点：https://vip.a3f.xyz】32 - 328ms
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #6"
+      - "日本(购买账号:shop.tgaaaa.com - 342ms #3"
+      - "日本(购买账号:shop.tgaaaa.com - 344ms #7"
+      - 美国(购买账号:shop.tgaaaa.com - 290ms
+      - 美国(购买账号:shop.tgaaaa.com - 112ms
+      - 🇺🇸_美国 (16) - 82ms
+      - 🇺🇸_美国 (13) - 74ms
+      - 🇺🇸_美国 (18) - 173ms
+      - vless-104.17.28.83 - 154ms
+      - United+States - 163ms
+      - United States/Reston [GH:SoliSpirit/v2ray-configs] - 210ms
+      - Malaysia - 170ms
+      - 🇺🇸238789 | ⚡️Telegram = t.me/S... - 101ms
+      - "🏳[www.v2nodes.com] vless- #13 - 140ms"
+      - 🇨🇦[www.v2nodes.com] ss-CA-1557... - 326ms
+      - 🏳[www.v2nodes.com] trojan- - 156ms
+      - "🇸🇬[www.v2nodes.com] trojan-SG #1 - 121ms"
+      - 🇳🇱NL_1|1.3MB/s - 94ms
+      - "🇺🇸 美国 | USA #12 - 226ms"
+      - US【高速节点：https://vip.a3f.xyz】38 - 219ms
+      - US【高速节点：https://vip.a3f.xyz】39 - 220ms
+      - US【高速节点：https://vip.a3f.xyz】40 - 217ms
+      - US【高速节点：https://vip.a3f.xyz】41 - 212ms
+      - US【高速节点：https://vip.a3f.xyz】42 - 273ms
 rules:
   - MATCH,Proxy

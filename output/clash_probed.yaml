@@ -5,22 +5,7 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: 美国(购买账号:shop.tgaaaa.com - 119ms
-    server: 172.64.149.88
-    port: 443
-    udp: true
-    type: vless
-    uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-    tls: true
-    servername: top-e4s.pages.dev
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: top-e4s.pages.dev
-  - name: 🇺🇸_美国 (33) - 135ms
+  - name: 🇺🇸_美国 (33) - 148ms
     server: 172.66.3.197
     port: 2087
     udp: true
@@ -35,7 +20,7 @@ proxies:
       path: /content/wiki/img/proxyip=proxyip.sg.cmliussss.net
       headers:
         Host: io2.nnnr.me
-  - name: 🇺🇸_美国 (22) - 245ms
+  - name: 🇺🇸_美国 (22) - 194ms
     server: 172.87.24.53
     port: 8443
     udp: true
@@ -43,15 +28,30 @@ proxies:
     password: fce629d692a7b1ad71a17dae29d8b3c6
     sni: 172.87.24.53
     skip-cert-verify: true
-  - name: United+Kingdom - 348ms
-    server: 82.38.31.202
-    port: 8080
+  - name: Canada - 155ms
+    server: 51.79.49.116
+    port: 8882
     udp: true
     type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: USA - 260ms
-    server: 84.17.41.2
+    cipher: aes-256-gcm
+    password: kDWvXYZoTBcGkC4
+  - name: United+States - 268ms
+    server: fans.liverpool.qzz.io
+    port: 2053
+    udp: true
+    type: vless
+    uuid: 2b8738de-1af5-4267-b101-c05707769ed4
+    tls: true
+    servername: FaNs.livErpoOl.qZZ.io
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /eyJqdW5rIjoiZXlpMnFWRURmWkp5ZCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+      headers:
+        Host: fans.liverpool.qzz.io
+  - name: Canada - 139ms
+    server: 23.162.200.198
     port: 18000
     udp: true
     type: vmess
@@ -61,63 +61,65 @@ proxies:
     tls: false
     network: tcp
     skip-cert-verify: true
-  - name: UK - 327ms
+  - name: EUA - 102ms
+    server: 15.204.246.132
+    port: 7307
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: FoOiGlkAA9yPEGP
+  - name: Estados+Unidos - 119ms
+    server: 15.204.247.124
+    port: 2375
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: faBAoD54k87UJG7
+  - name: Estados+Unidos - 165ms
+    server: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+    port: 443
+    udp: true
+    type: vless
+    uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+    tls: true
+    servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /
+      headers:
+        Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  - name: vless-fans.liverpool.qzz.io - 119ms
+    server: fans.liverpool.qzz.io
+    port: 2083
+    udp: true
+    type: vless
+    uuid: 2b8738de-1af5-4267-b101-c05707769ed4
+    tls: true
+    servername: FANs.LIVeRPOol.QZz.IO
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /eyJqdW5rIjoiY0Y0cENQUmxsNyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=?ed=2560
+      headers:
+        Host: fans.liverpool.qzz.io
+  - name: 英国 - 349ms
     server: 141.98.101.181
     port: 443
     udp: true
     type: ss
     cipher: aes-128-gcm
     password: shadowsocks
-  - name: Bulgaria - 304ms
-    server: 94.156.250.148
-    port: 7001
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: RexnBgU7EV5ADxG
-  - name: United+Kingdom - 344ms
-    server: 82.38.31.47
+  - name: The+Netherlands - 344ms
+    server: 193.29.139.212
     port: 8080
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-  - name: United+Kingdom - 347ms
-    server: 82.38.31.194
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: Reino+Unido - 330ms
-    server: 82.38.31.217
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: Royaume-Uni - 349ms
-    server: 82.38.31.219
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: Royaume-Uni - 341ms
-    server: 82.38.31.213
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: 英国 - 349ms
-    server: 82.38.31.180
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #3 - 84ms"
+    password: QCXDxuDlTTMD7jtgHUjIoj
+  - name: "🇸🇬[www.v2nodes.com] vless-SG #1 - 134ms"
     server: 104.18.109.147
     port: 2052
     udp: true
@@ -132,22 +134,7 @@ proxies:
       path: /Telegram-XV2ry2?ed=2048
       headers:
         Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-  - name: "🏳[www.v2nodes.com] vless- #7 - 264ms"
-    server: www.gov.se
-    port: 8080
-    udp: true
-    type: vless
-    uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-    tls: false
-    servername: www.gov.se
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-  - name: 🇸🇬[www.v2nodes.com] vless-SG-2... - 62ms
+  - name: 🇸🇬[www.v2nodes.com] vless-SG-2... - 145ms
     server: 104.26.13.31
     port: 8080
     udp: true
@@ -162,18 +149,37 @@ proxies:
       path: /
       headers:
         Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #8 - 342ms"
-    server: 159.195.207.238
-    port: 49313
+  - name: "🇸🇬[www.v2nodes.com] vless-SG #4 - 137ms"
+    server: 188.114.97.6
+    port: 443
     udp: true
     type: vless
-    uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-    tls: false
-    servername: 159.195.207.238
-    network: tcp
+    uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+    tls: true
+    servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+    network: ws
     flow: ""
     skip-cert-verify: true
-  - name: 🇬🇧[www.v2nodes.com] vless-GB-1... - 280ms
+    ws-opts:
+      path: /9BozNyvQ8VdRvsYX?ed=2560fp=unsafe
+      headers:
+        Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #9 - 130ms"
+    server: 104.18.40.114
+    port: 2096
+    udp: true
+    type: vless
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    tls: true
+    servername: iok990.pages.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /
+      headers:
+        Host: iok990.pages.dev
+  - name: 🇬🇧[www.v2nodes.com] vless-GB-1... - 300ms
     server: 57.129.131.200
     port: 4443
     udp: true
@@ -184,7 +190,37 @@ proxies:
     network: tcp
     flow: ""
     skip-cert-verify: true
-  - name: "🏳[www.v2nodes.com] vless- #8 - 143ms"
+  - name: 🇸🇬[www.v2nodes.com] vless-SG-5... - 172ms
+    server: 172.64.150.18
+    port: 443
+    udp: true
+    type: vless
+    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+    tls: true
+    servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /?edfp=chrome
+      headers:
+        Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 236ms"
+    server: 104.26.14.111
+    port: 2096
+    udp: true
+    type: vless
+    uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+    tls: true
+    servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /novels/torrent/teacher/pasargadcofp=firefox
+      headers:
+        Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #3 - 155ms"
     server: uspanel.unixzone.us
     port: 30016
     udp: true
@@ -199,224 +235,133 @@ proxies:
       path: /usserver
       headers:
         Host: uspanel.unixzone.us
-  - name: 🇨🇦[www.v2nodes.com] ss-CA-1557... - 98ms
+  - name: 🇨🇦[www.v2nodes.com] ss-CA-1557... - 264ms
     server: 51.222.136.236
     port: 8882
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
-  - name: 🇨🇭[www.v2nodes.com] ss-CH-1616... - 350ms
-    server: 23.166.88.127
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇩🇪[www.v2nodes.com] ss-DE-1625... - 323ms
+  - name: "🏳[www.v2nodes.com] ss- #3 - 349ms"
     server: 136.176.66.193
     port: 443
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
     password: SWBJ2eOCrLJkAAA
-  - name: 🇩🇪[www.v2nodes.com] ss-DE-1602... - 314ms
+  - name: 🇩🇪[www.v2nodes.com] ss-DE-1602... - 332ms
     server: 185.176.204.18
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🏳[www.v2nodes.com] ss- #3 - 327ms"
-    server: 23.162.152.22
+  - name: "🇫🇷[www.v2nodes.com] ss-FR-1615... #1 - 345ms"
+    server: 172.99.189.142
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇫🇷[www.v2nodes.com] ss-FR-1615... - 331ms
-    server: 38.109.228.110
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🏳[www.v2nodes.com] ss- #4 - 336ms"
-    server: 167.17.64.27
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇫🇷[www.v2nodes.com] ss-FR-1615... #3 - 331ms"
-    server: 167.17.64.22
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇬🇧[www.v2nodes.com] ss-GB-1616... - 280ms
+  - name: 🇬🇧[www.v2nodes.com] ss-GB-1616... - 320ms
     server: 198.244.201.129
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1616... #1 - 279ms"
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1616... #1 - 327ms"
     server: 198.244.202.215
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1615... #1 - 324ms"
-    server: 38.114.120.221
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🏳[www.v2nodes.com] ss- #5 - 298ms"
-    server: 185.176.206.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇬🇧[www.v2nodes.com] ss-GB-8004... - 315ms
-    server: 141.98.101.178
-    port: 443
-    udp: true
-    type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: "🏳[www.v2nodes.com] ss- #7 - 328ms"
-    server: 141.98.101.182
-    port: 443
-    udp: true
-    type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: 🇬🇧[www.v2nodes.com] ss-GB-7957... - 318ms
-    server: 141.98.101.179
-    port: 443
-    udp: true
-    type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1614... - 314ms
-    server: 151.241.19.36
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 310ms"
+  - name: "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 343ms"
     server: 151.241.19.29
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1564... - 349ms
+  - name: 🇳🇱[www.v2nodes.com] ss-NL-1564... - 344ms
     server: 82.38.31.46
     port: 8080
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
     password: oZIoA69Q8yhcQV8ka3Pa3A
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1452... - 342ms
-    server: 82.38.31.181
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: "🇳🇱[www.v2nodes.com] ss-NL-1452... #2 - 326ms"
-    server: 82.38.31.207
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: "🏳[www.v2nodes.com] ss- #11 - 343ms"
+  - name: "🇳🇱[www.v2nodes.com] ss-NL-1452... #3 - 346ms"
     server: 82.38.31.203
     port: 8080
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
     password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: "🏳[www.v2nodes.com] ss- #12 - 342ms"
-    server: 178.83.185.156
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1394... - 336ms
-    server: 82.38.31.201
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1389... - 308ms
+  - name: 🇳🇱[www.v2nodes.com] ss-NL-1389... - 350ms
     server: 108.181.122.170
     port: 443
     udp: true
     type: ss
     cipher: chacha20-ietf-poly1305
     password: CJmTCCx7Ltud
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1281... - 341ms
-    server: 82.38.31.35
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-  - name: 🇳🇱[www.v2nodes.com] ss-NL-1143... - 332ms
-    server: 82.38.31.198
-    port: 8080
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1616... - 113ms
+  - name: 🇺🇸[www.v2nodes.com] ss-US-1616... - 146ms
     server: 149.40.57.134
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1616... #1 - 140ms"
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1616... #1 - 149ms"
     server: 38.91.107.188
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🏳[www.v2nodes.com] ss- #13 - 151ms"
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1616... #2 - 140ms"
     server: 23.150.152.38
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1615... - 170ms
+  - name: 🇺🇸[www.v2nodes.com] ss-US-1615... - 212ms
     server: 137.184.89.151
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🏳[www.v2nodes.com] ss- #14 - 19ms"
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1615... #1 - 100ms"
     server: 38.128.66.32
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸 美国 | USA #12 - 153ms"
+  - name: United States/Reston [GH:SoliSpirit/v2ray-configs] - 122ms
+    server: 15.204.247.244
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: pKEW8JPByTVTLtM
+  - name: United States/Chicago [GH:SoliSpirit/v2ray-configs] - 89ms
+    server: 67.220.73.247
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: DGjtV63aPW3E
+  - name: United States/Los Angeles [GH:SoliSpirit/v2ray-configs] - 174ms
+    server: 108.181.9.202
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: G5p6ww4o67HB
+  - name: "🇺🇸 美国 | USA #12 - 236ms"
     server: 107.172.3.234
     port: 8443
     udp: true
@@ -431,81 +376,48 @@ proxies:
       path: /609f98eb5e487534
       headers:
         Host: 107.172.3.234
-  - name: 🇺🇸[www.v2nodes.com] vless-US-1... - 228ms
-    server: 47.77.239.41
-    port: 443
-    udp: true
-    type: vless
-    uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-    tls: true
-    servername: 47.77.239.41
-    network: tcp
-    flow: xtls-rprx-vision
-    skip-cert-verify: true
-  - name: United States/Reston [TG] - 82ms
-    server: 15.204.247.244
-    port: 443
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: pKEW8JPByTVTLtM
 proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
-      - 美国(购买账号:shop.tgaaaa.com - 119ms
-      - 🇺🇸_美国 (33) - 135ms
-      - 🇺🇸_美国 (22) - 245ms
-      - United+Kingdom - 348ms
-      - USA - 260ms
-      - UK - 327ms
-      - Bulgaria - 304ms
-      - United+Kingdom - 344ms
-      - United+Kingdom - 347ms
-      - Reino+Unido - 330ms
-      - Royaume-Uni - 349ms
-      - Royaume-Uni - 341ms
+      - 🇺🇸_美国 (33) - 148ms
+      - 🇺🇸_美国 (22) - 194ms
+      - Canada - 155ms
+      - United+States - 268ms
+      - Canada - 139ms
+      - EUA - 102ms
+      - Estados+Unidos - 119ms
+      - Estados+Unidos - 165ms
+      - vless-fans.liverpool.qzz.io - 119ms
       - 英国 - 349ms
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #3 - 84ms"
-      - "🏳[www.v2nodes.com] vless- #7 - 264ms"
-      - 🇸🇬[www.v2nodes.com] vless-SG-2... - 62ms
-      - "🇩🇪[www.v2nodes.com] vless-DE-1... #8 - 342ms"
-      - 🇬🇧[www.v2nodes.com] vless-GB-1... - 280ms
-      - "🏳[www.v2nodes.com] vless- #8 - 143ms"
-      - 🇨🇦[www.v2nodes.com] ss-CA-1557... - 98ms
-      - 🇨🇭[www.v2nodes.com] ss-CH-1616... - 350ms
-      - 🇩🇪[www.v2nodes.com] ss-DE-1625... - 323ms
-      - 🇩🇪[www.v2nodes.com] ss-DE-1602... - 314ms
-      - "🏳[www.v2nodes.com] ss- #3 - 327ms"
-      - 🇫🇷[www.v2nodes.com] ss-FR-1615... - 331ms
-      - "🏳[www.v2nodes.com] ss- #4 - 336ms"
-      - "🇫🇷[www.v2nodes.com] ss-FR-1615... #3 - 331ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-1616... - 280ms
-      - "🇬🇧[www.v2nodes.com] ss-GB-1616... #1 - 279ms"
-      - "🇬🇧[www.v2nodes.com] ss-GB-1615... #1 - 324ms"
-      - "🏳[www.v2nodes.com] ss- #5 - 298ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-8004... - 315ms
-      - "🏳[www.v2nodes.com] ss- #7 - 328ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-7957... - 318ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1614... - 314ms
-      - "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 310ms"
-      - 🇳🇱[www.v2nodes.com] ss-NL-1564... - 349ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1452... - 342ms
-      - "🇳🇱[www.v2nodes.com] ss-NL-1452... #2 - 326ms"
-      - "🏳[www.v2nodes.com] ss- #11 - 343ms"
-      - "🏳[www.v2nodes.com] ss- #12 - 342ms"
-      - 🇳🇱[www.v2nodes.com] ss-NL-1394... - 336ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1389... - 308ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1281... - 341ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1143... - 332ms
-      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 113ms
-      - "🇺🇸[www.v2nodes.com] ss-US-1616... #1 - 140ms"
-      - "🏳[www.v2nodes.com] ss- #13 - 151ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1615... - 170ms
-      - "🏳[www.v2nodes.com] ss- #14 - 19ms"
-      - "🇺🇸 美国 | USA #12 - 153ms"
-      - 🇺🇸[www.v2nodes.com] vless-US-1... - 228ms
-      - United States/Reston [TG] - 82ms
+      - The+Netherlands - 344ms
+      - "🇸🇬[www.v2nodes.com] vless-SG #1 - 134ms"
+      - 🇸🇬[www.v2nodes.com] vless-SG-2... - 145ms
+      - "🇸🇬[www.v2nodes.com] vless-SG #4 - 137ms"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #9 - 130ms"
+      - 🇬🇧[www.v2nodes.com] vless-GB-1... - 300ms
+      - 🇸🇬[www.v2nodes.com] vless-SG-5... - 172ms
+      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 236ms"
+      - "🇺🇸[www.v2nodes.com] vless-US-1... #3 - 155ms"
+      - 🇨🇦[www.v2nodes.com] ss-CA-1557... - 264ms
+      - "🏳[www.v2nodes.com] ss- #3 - 349ms"
+      - 🇩🇪[www.v2nodes.com] ss-DE-1602... - 332ms
+      - "🇫🇷[www.v2nodes.com] ss-FR-1615... #1 - 345ms"
+      - 🇬🇧[www.v2nodes.com] ss-GB-1616... - 320ms
+      - "🇬🇧[www.v2nodes.com] ss-GB-1616... #1 - 327ms"
+      - "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 343ms"
+      - 🇳🇱[www.v2nodes.com] ss-NL-1564... - 344ms
+      - "🇳🇱[www.v2nodes.com] ss-NL-1452... #3 - 346ms"
+      - 🇳🇱[www.v2nodes.com] ss-NL-1389... - 350ms
+      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 146ms
+      - "🇺🇸[www.v2nodes.com] ss-US-1616... #1 - 149ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1616... #2 - 140ms"
+      - 🇺🇸[www.v2nodes.com] ss-US-1615... - 212ms
+      - "🇺🇸[www.v2nodes.com] ss-US-1615... #1 - 100ms"
+      - United States/Reston [GH:SoliSpirit/v2ray-configs] - 122ms
+      - United States/Chicago [GH:SoliSpirit/v2ray-configs] - 89ms
+      - United States/Los Angeles [GH:SoliSpirit/v2ray-configs] - 174ms
+      - "🇺🇸 美国 | USA #12 - 236ms"
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -513,58 +425,43 @@ proxy-groups:
     type: select
     proxies:
       - Auto Select
-      - 美国(购买账号:shop.tgaaaa.com - 119ms
-      - 🇺🇸_美国 (33) - 135ms
-      - 🇺🇸_美国 (22) - 245ms
-      - United+Kingdom - 348ms
-      - USA - 260ms
-      - UK - 327ms
-      - Bulgaria - 304ms
-      - United+Kingdom - 344ms
-      - United+Kingdom - 347ms
-      - Reino+Unido - 330ms
-      - Royaume-Uni - 349ms
-      - Royaume-Uni - 341ms
+      - 🇺🇸_美国 (33) - 148ms
+      - 🇺🇸_美国 (22) - 194ms
+      - Canada - 155ms
+      - United+States - 268ms
+      - Canada - 139ms
+      - EUA - 102ms
+      - Estados+Unidos - 119ms
+      - Estados+Unidos - 165ms
+      - vless-fans.liverpool.qzz.io - 119ms
       - 英国 - 349ms
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #3 - 84ms"
-      - "🏳[www.v2nodes.com] vless- #7 - 264ms"
-      - 🇸🇬[www.v2nodes.com] vless-SG-2... - 62ms
-      - "🇩🇪[www.v2nodes.com] vless-DE-1... #8 - 342ms"
-      - 🇬🇧[www.v2nodes.com] vless-GB-1... - 280ms
-      - "🏳[www.v2nodes.com] vless- #8 - 143ms"
-      - 🇨🇦[www.v2nodes.com] ss-CA-1557... - 98ms
-      - 🇨🇭[www.v2nodes.com] ss-CH-1616... - 350ms
-      - 🇩🇪[www.v2nodes.com] ss-DE-1625... - 323ms
-      - 🇩🇪[www.v2nodes.com] ss-DE-1602... - 314ms
-      - "🏳[www.v2nodes.com] ss- #3 - 327ms"
-      - 🇫🇷[www.v2nodes.com] ss-FR-1615... - 331ms
-      - "🏳[www.v2nodes.com] ss- #4 - 336ms"
-      - "🇫🇷[www.v2nodes.com] ss-FR-1615... #3 - 331ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-1616... - 280ms
-      - "🇬🇧[www.v2nodes.com] ss-GB-1616... #1 - 279ms"
-      - "🇬🇧[www.v2nodes.com] ss-GB-1615... #1 - 324ms"
-      - "🏳[www.v2nodes.com] ss- #5 - 298ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-8004... - 315ms
-      - "🏳[www.v2nodes.com] ss- #7 - 328ms"
-      - 🇬🇧[www.v2nodes.com] ss-GB-7957... - 318ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1614... - 314ms
-      - "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 310ms"
-      - 🇳🇱[www.v2nodes.com] ss-NL-1564... - 349ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1452... - 342ms
-      - "🇳🇱[www.v2nodes.com] ss-NL-1452... #2 - 326ms"
-      - "🏳[www.v2nodes.com] ss- #11 - 343ms"
-      - "🏳[www.v2nodes.com] ss- #12 - 342ms"
-      - 🇳🇱[www.v2nodes.com] ss-NL-1394... - 336ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1389... - 308ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1281... - 341ms
-      - 🇳🇱[www.v2nodes.com] ss-NL-1143... - 332ms
-      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 113ms
-      - "🇺🇸[www.v2nodes.com] ss-US-1616... #1 - 140ms"
-      - "🏳[www.v2nodes.com] ss- #13 - 151ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1615... - 170ms
-      - "🏳[www.v2nodes.com] ss- #14 - 19ms"
-      - "🇺🇸 美国 | USA #12 - 153ms"
-      - 🇺🇸[www.v2nodes.com] vless-US-1... - 228ms
-      - United States/Reston [TG] - 82ms
+      - The+Netherlands - 344ms
+      - "🇸🇬[www.v2nodes.com] vless-SG #1 - 134ms"
+      - 🇸🇬[www.v2nodes.com] vless-SG-2... - 145ms
+      - "🇸🇬[www.v2nodes.com] vless-SG #4 - 137ms"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #9 - 130ms"
+      - 🇬🇧[www.v2nodes.com] vless-GB-1... - 300ms
+      - 🇸🇬[www.v2nodes.com] vless-SG-5... - 172ms
+      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 236ms"
+      - "🇺🇸[www.v2nodes.com] vless-US-1... #3 - 155ms"
+      - 🇨🇦[www.v2nodes.com] ss-CA-1557... - 264ms
+      - "🏳[www.v2nodes.com] ss- #3 - 349ms"
+      - 🇩🇪[www.v2nodes.com] ss-DE-1602... - 332ms
+      - "🇫🇷[www.v2nodes.com] ss-FR-1615... #1 - 345ms"
+      - 🇬🇧[www.v2nodes.com] ss-GB-1616... - 320ms
+      - "🇬🇧[www.v2nodes.com] ss-GB-1616... #1 - 327ms"
+      - "🇳🇱[www.v2nodes.com] ss-NL-1614... #1 - 343ms"
+      - 🇳🇱[www.v2nodes.com] ss-NL-1564... - 344ms
+      - "🇳🇱[www.v2nodes.com] ss-NL-1452... #3 - 346ms"
+      - 🇳🇱[www.v2nodes.com] ss-NL-1389... - 350ms
+      - 🇺🇸[www.v2nodes.com] ss-US-1616... - 146ms
+      - "🇺🇸[www.v2nodes.com] ss-US-1616... #1 - 149ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1616... #2 - 140ms"
+      - 🇺🇸[www.v2nodes.com] ss-US-1615... - 212ms
+      - "🇺🇸[www.v2nodes.com] ss-US-1615... #1 - 100ms"
+      - United States/Reston [GH:SoliSpirit/v2ray-configs] - 122ms
+      - United States/Chicago [GH:SoliSpirit/v2ray-configs] - 89ms
+      - United States/Los Angeles [GH:SoliSpirit/v2ray-configs] - 174ms
+      - "🇺🇸 美国 | USA #12 - 236ms"
 rules:
   - MATCH,Proxy

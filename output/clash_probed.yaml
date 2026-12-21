@@ -5,81 +5,15 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: GB VMESS-01 | free-nodes - 259ms
-    server: 178.93.212.35
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: US VMESS-08 | free-nodes - 190ms
-    server: 173.232.182.152
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: US VMESS-10 | free-nodes - 188ms
-    server: 173.232.182.69
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: US VMESS-12 | free-nodes - 326ms
-    server: 40.27.216.6
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: US VMESS-13 | free-nodes - 191ms
-    server: 173.232.182.51
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: GB VMESS-14 | free-nodes - 257ms
-    server: 178.93.212.6
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: US SS-06 | free-nodes - 266ms
-    server: 40.27.216.27
+  - name: GB SS-01 | free-nodes - 216ms
+    server: 178.93.212.45
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: GB VMESS-07 | free-nodes - 264ms
-    server: 178.93.212.159
+  - name: GB VMESS-03 | free-nodes - 293ms
+    server: 151.242.20.6
     port: 11371
     udp: true
     type: vmess
@@ -89,208 +23,7 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: GB SS-09 | free-nodes - 194ms
-    server: 178.93.212.162
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 罗马尼亚 V2CROSS.COM - 130ms
-    server: 176.126.194.26
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 乌克兰 V2CROSS.COM - 261ms
-    server: 178.93.212.107
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: raw
-    skip-cert-verify: true
-  - name: 乌克兰 V2CROSS.COM - 263ms
-    server: 178.93.212.125
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 乌克兰 V2CROSS.COM - 256ms
-    server: 178.93.212.69
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 美国+联合航空通信网络(北部通用) - 187ms
-    server: 76.9.109.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (86) - 132ms
-    server: 176.126.194.17
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (87) - 134ms
-    server: 158.173.4.208
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (88) - 132ms
-    server: 176.126.194.15
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (92) - 132ms
-    server: 158.173.4.8
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (96) - 136ms
-    server: 176.126.194.24
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (102) - 133ms
-    server: 176.126.194.42
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (103) - 135ms
-    server: 176.126.194.33
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (110) - 187ms
-    server: 173.232.182.123
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (111) - 183ms
-    server: 173.232.182.132
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (113) - 184ms
-    server: 173.232.182.168
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (116) - 189ms
-    server: 173.232.182.161
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (119) - 189ms
-    server: 173.232.182.150
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (120) - 186ms
-    server: 173.232.182.33
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (122) - 190ms
+  - name: US VMESS-05 | free-nodes - 186ms
     server: 173.232.182.42
     port: 11371
     udp: true
@@ -301,19 +34,15 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸_美国 (124) - 187ms
-    server: 173.232.182.98
-    port: 1270
+  - name: US SS-06 | free-nodes - 260ms
+    server: 40.27.216.27
+    port: 19999
     udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (127) - 194ms
-    server: 173.232.182.6
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: GB VMESS-07 | free-nodes - 269ms
+    server: 178.93.212.159
     port: 11371
     udp: true
     type: vmess
@@ -323,73 +52,14 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸_美国 (133) - 243ms
-    server: 76.9.109.69
-    port: 11371
+  - name: GB SS-09 | free-nodes - 200ms
+    server: 178.93.212.162
+    port: 19999
     udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (134) - 232ms
-    server: 76.9.109.17
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (136) - 184ms
-    server: 173.232.182.87
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (138) - 183ms
-    server: 173.232.182.116
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (152) - 190ms
-    server: 173.232.182.15
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (157) - 229ms
-    server: 76.9.109.78
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (158) - 185ms
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 V2CROSS.COM - 186ms
     server: 173.232.182.26
     port: 1270
     udp: true
@@ -400,30 +70,15 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸_美国 (161) - 308ms
-    server: 40.27.216.69
-    port: 11371
+  - name: 丹麦+V2CROSS.COM - 180ms
+    server: 158.173.6.9
+    port: 19999
     udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (168) - 189ms
-    server: 173.232.182.96
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (174) - 348ms
-    server: 40.27.216.26
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 美国 V2CROSS.COM - 189ms
+    server: 173.232.182.161
     port: 1270
     udp: true
     type: vmess
@@ -433,194 +88,7 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸_美国 (178) - 242ms
-    server: 76.9.109.71
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (180) - 313ms
-    server: 40.27.216.17
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (10) - 256ms
-    server: 178.93.212.51
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (11) - 260ms
-    server: 178.93.212.96
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (13) - 263ms
-    server: 178.93.212.24
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (181) - 245ms
-    server: 76.9.109.53
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (15) - 261ms
-    server: 178.93.212.150
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (16) - 257ms
-    server: 178.93.212.71
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (17) - 257ms
-    server: 178.93.212.233
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (19) - 262ms
-    server: 178.93.212.134
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (20) - 256ms
-    server: 178.93.212.98
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (23) - 287ms
-    server: 178.93.212.80
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (25) - 256ms
-    server: 178.93.212.170
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (27) - 258ms
-    server: 178.93.212.123
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (29) - 259ms
-    server: 178.93.212.152
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (30) - 260ms
-    server: 178.93.212.231
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (32) - 260ms
-    server: 178.93.212.132
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (36) - 258ms
+  - name: 乌克兰 V2CROSS.COM - 252ms
     server: 178.93.212.168
     port: 11371
     udp: true
@@ -631,19 +99,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸_美国 (184) - 191ms
-    server: 173.232.182.60
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (37) - 260ms
-    server: 178.93.212.89
+  - name: 乌克兰 V2CROSS.COM - 261ms
+    server: 178.93.212.134
     port: 1270
     udp: true
     type: vmess
@@ -653,29 +110,18 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (42) - 259ms
-    server: 178.93.212.222
-    port: 11371
+  - name: 乌克兰 V2CROSS.COM - 255ms
+    server: 178.93.212.107
+    port: 1270
     udp: true
     type: vmess
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
-    network: tcp
+    network: raw
     skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (43) - 255ms
-    server: 178.93.212.177
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (185) - 187ms
+  - name: 美国 V2CROSS.COM - 188ms
     server: 173.232.182.159
     port: 11371
     udp: true
@@ -686,8 +132,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (44) - 260ms
-    server: 178.93.212.114
+  - name: 美国 V2CROSS.COM - 190ms
+    server: 173.232.182.123
     port: 11371
     udp: true
     type: vmess
@@ -697,19 +143,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (47) - 265ms
-    server: 178.93.212.78
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (48) - 261ms
-    server: 178.93.212.143
+  - name: 丹麦 V2CROSS.COM - 132ms
+    server: 158.173.4.208
     port: 1270
     udp: true
     type: vmess
@@ -719,655 +154,32 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (49) - 263ms
-    server: 178.93.212.224
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 (187) - 236ms
-    server: 76.9.109.60
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (52) - 263ms
-    server: 178.93.212.116
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (63) - 252ms
-    server: 178.93.212.42
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (64) - 268ms
-    server: 178.93.212.195
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (69) - 259ms
-    server: 178.93.212.188
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇨🇦_加拿大 (77) - 264ms
-    server: 178.93.212.105
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸_美国 - 40ms
-    server: 45.86.50.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇹🇼_台湾 - 283ms
-    server: 136.176.200.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇹🇼_台湾 (2) - 284ms
-    server: 136.176.200.18
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (2) - 30ms
-    server: 45.86.50.18
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (3) - 127ms
-    server: 176.116.34.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (4) - 100ms
-    server: 176.126.192.18
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (5) - 102ms
-    server: 167.88.61.61
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (6) - 100ms
-    server: 176.126.194.27
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (7) - 91ms
-    server: 167.88.61.119
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (8) - 138ms
-    server: 173.232.182.36
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (9) - 200ms
-    server: 84.20.18.99
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (15) - 161ms
-    server: 67.220.73.211
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (16) - 186ms
-    server: 172.111.38.151
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (17) - 242ms
-    server: 162.251.62.20
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (18) - 100ms
-    server: 79.110.53.2
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (19) - 195ms
-    server: 139.64.164.118
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (20) - 187ms
-    server: 172.111.38.211
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 - 201ms
-    server: 178.93.212.27
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (21) - 305ms
-    server: 169.197.141.29
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (2) - 192ms
-    server: 178.93.212.81
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (22) - 191ms
-    server: 148.72.132.153
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (23) - 102ms
-    server: 79.110.53.42
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (27) - 218ms
-    server: 140.150.199.42
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (28) - 192ms
-    server: 172.111.38.103
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (3) - 197ms
-    server: 178.93.212.216
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (4) - 193ms
-    server: 178.93.212.225
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (5) - 197ms
-    server: 178.93.212.144
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (6) - 196ms
-    server: 178.93.212.99
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (31) - 213ms
-    server: 140.150.199.34
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (32) - 189ms
-    server: 139.64.165.116
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (48) - 200ms
-    server: 172.111.38.48
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (51) - 56ms
-    server: 15.204.109.149
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (53) - 275ms
-    server: 216.106.182.134
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (57) - 182ms
-    server: 68.67.199.90
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (61) - 264ms
-    server: 66.163.125.167
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (62) - 260ms
-    server: 216.106.182.111
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (63) - 197ms
-    server: 139.64.164.123
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (64) - 216ms
-    server: 172.111.38.129
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (65) - 190ms
-    server: 172.111.38.206
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (66) - 98ms
-    server: 79.110.54.186
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (67) - 101ms
-    server: 79.110.53.234
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (72) - 297ms
-    server: 31.56.102.18
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (73) - 112ms
-    server: 31.59.70.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (74) - 192ms
-    server: 172.111.38.237
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (77) - 222ms
-    server: 66.185.30.132
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (7) - 192ms
-    server: 178.93.212.108
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (83) - 191ms
-    server: 158.173.6.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (9) - 194ms
-    server: 178.93.212.36
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (98) - 99ms
-    server: 158.173.4.209
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (125) - 189ms
-    server: 76.9.109.72
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (135) - 268ms
-    server: 40.27.216.9
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (137) - 185ms
-    server: 76.9.109.54
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (145) - 195ms
-    server: 76.9.109.27
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (148) - 194ms
-    server: 76.9.109.18
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (149) - 190ms
-    server: 76.9.109.81
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (155) - 191ms
-    server: 76.9.109.63
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (160) - 256ms
-    server: 40.27.216.72
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (170) - 251ms
+  - name: 美国+ - 254ms
     server: 40.27.216.18
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (176) - 263ms
-    server: 40.27.216.63
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (177) - 239ms
-    server: 40.27.216.81
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (182) - 262ms
-    server: 40.27.216.45
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (18) - 195ms
-    server: 178.93.212.90
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (21) - 197ms
-    server: 178.93.212.135
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (33) - 199ms
-    server: 178.93.212.234
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (183) - 186ms
-    server: 76.9.109.45
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (45) - 206ms
-    server: 178.93.212.189
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (50) - 203ms
-    server: 178.93.212.171
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸_美国 (186) - 248ms
-    server: 40.27.216.54
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (61) - 213ms
-    server: 178.93.212.45
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇨🇦_加拿大 (66) - 197ms
-    server: 178.93.212.207
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: Canada - 228ms
-    server: 51.222.12.127
-    port: 445
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: zDNVedRFPQexG9v
-  - name: USA - 79ms
-    server: 172.67.75.194
-    port: 8443
-    udp: true
-    type: vless
-    uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-    tls: true
-    servername: c7dabe95.proxy-978.pages.dev
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: c7dabe95.proxy-978.pages.dev
-  - name: United+States - 99ms
-    server: 172.66.47.45
-    port: 443
-    udp: true
-    type: vless
-    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-    tls: true
-    servername: EZAcCESS-pROjECt-F62c30.PAGES.dEv
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=?ed=2560
-      headers:
-        Host: ezaccess-project-f62c30.pages.dev
-  - name: 🇲🇽MX_1|2.5MB/s - 220ms
+  - name: 伊朗+V2CROSS.COM - 223ms
     server: 151.242.20.36
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇳🇱NL_6|1.5MB/s - 83ms
-    server: kclx.eu.org
-    port: 443
+  - name: "美国 V2CROSS.COM - 190ms #2"
+    server: 173.232.182.168
+    port: 11371
     udp: true
-    type: vless
-    uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
     tls: true
-    servername: kclx.eu.org
-    network: ws
-    flow: ""
+    network: tcp
     skip-cert-verify: true
-    ws-opts:
-      path: /154.16.10.34-8080
-      headers:
-        Host: kclx.eu.org
-  - name: 🇩🇪DE_35|3.0MB/s - 74ms
-    server: support.zoom.us.vltj.qzz.io
-    port: 443
-    udp: true
-    type: vless
-    uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
-    tls: true
-    servername: support.zoom.us.vltj.qzz.io
-    network: ws
-    flow: ""
-    skip-cert-verify: true
-    ws-opts:
-      path: /id-pusat
-      headers:
-        Host: support.zoom.us.vltj.qzz.io
-  - name: United+States - 133ms
-    server: 173.244.56.6
-    port: 443
-    udp: true
-    type: ss
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: vless-162.159.152.205 - 98ms
+  - name: vless-162.159.152.205 - 103ms
     server: 162.159.152.205
     port: 443
     udp: true
@@ -1382,8 +194,147 @@ proxies:
       path: /
       headers:
         Host: vless2-8vx.pages.dev
-  - name: United States - 205ms
-    server: 67.220.85.46
+  - name: 🇺🇸US_1|2.3MB/s - 322ms
+    server: 185.155.103.8
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_2|1.2MB/s - 189ms
+    server: 173.232.182.116
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_5|1.2MB/s - 131ms
+    server: 176.126.194.24
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_6|1.7MB/s - 132ms
+    server: 176.126.194.26
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_7|2.0MB/s - 135ms
+    server: 176.126.194.33
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_8|1.1MB/s - 133ms
+    server: 176.126.194.42
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦CA_1|1021KB/s - 272ms
+    server: 178.93.212.89
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_9|2.0MB/s - 350ms
+    server: 40.27.216.71
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_11|1.4MB/s - 188ms
+    server: 173.232.182.134
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦CA_2|1.4MB/s - 195ms
+    server: 178.93.212.126
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸US_12|1.5MB/s - 184ms
+    server: 173.232.182.98
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦CA_3|2.0MB/s - 258ms
+    server: 178.93.212.78
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_19|3.0MB/s - 192ms
+    server: 173.232.182.33
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: EUA - 313ms
+    server: 38.110.1.246
     port: 18000
     udp: true
     type: vmess
@@ -1393,8 +344,8 @@ proxies:
     tls: false
     network: tcp
     skip-cert-verify: true
-  - name: United States - 288ms
-    server: 38.91.107.49
+  - name: United States - 181ms
+    server: 84.17.41.2
     port: 18000
     udp: true
     type: vmess
@@ -1402,9 +353,24 @@ proxies:
     alterId: 0
     cipher: auto
     tls: false
-    network: raw
+    network: tcp
     skip-cert-verify: true
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 93ms"
+  - name: vless-medium.com - 79ms
+    server: medium.com
+    port: 443
+    udp: true
+    type: vless
+    uuid: f2a73750-3087-48ff-a763-1348c15dce68
+    tls: true
+    servername: rAyAn-007.mAxImA.DpDnS.OrG
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: rAyAn-007.mAxImA.DpDnS.OrG
+  - name: 🇸🇬[www.v2nodes.com] vless-SG-2... - 81ms
     server: 104.18.109.147
     port: 2052
     udp: true
@@ -1419,7 +385,7 @@ proxies:
       path: /Telegram-XV2ry2?ed=2048
       headers:
         Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #3 - 66ms"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 69ms"
     server: 104.26.13.31
     port: 8080
     udp: true
@@ -1434,7 +400,759 @@ proxies:
       path: /
       headers:
         Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #2 - 104ms"
+  - name: 🇨🇦[www.v2nodes.com] ss-CA-1626... - 193ms
+    server: 178.93.212.18
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1626... #1 - 196ms"
+    server: 178.93.212.108
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇨🇦CA_2|1.4MB/s - 195ms #2"
+    server: 178.93.212.36
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦CA_1|2.2MB/s - 196ms
+    server: 178.93.212.117
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #3 - 196ms"
+    server: 178.93.212.171
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦[www.v2nodes.com] ss-CA-1538... - 235ms
+    server: 51.222.12.127
+    port: 445
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: zDNVedRFPQexG9v
+  - name: 🇬🇧[www.v2nodes.com] ss-GB-1626... - 110ms
+    server: 185.122.130.9
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #3 - 316ms"
+    server: 8.216.9.151
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #4 - 314ms"
+    server: 8.216.18.167
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #5 - 321ms"
+    server: 8.216.14.14
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #8 - 308ms"
+    server: 8.216.18.189
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #12 - 316ms"
+    server: 8.216.18.170
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #14 - 313ms"
+    server: 8.216.6.223
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #20 - 319ms"
+    server: 8.209.249.190
+    port: 5555
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+  - name: 🇺🇸[www.v2nodes.com] ss-US-1626... - 188ms
+    server: 76.9.109.81
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 236ms"
+    server: 40.27.216.63
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 262ms"
+    server: 40.27.216.54
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 233ms"
+    server: 40.27.216.72
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇸🇬[www.v2nodes.com] trojan-SG-... #1 - 103ms"
+    server: www.wto.org
+    port: 8443
+    udp: true
+    type: trojan
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    sni: jiangjc.pages.dev
+    network: ws
+    skip-cert-verify: true
+    ws-opts:
+      path: /
+      headers:
+        Host: jiangjc.pages.dev
+  - name: 加拿大2|@ripaojiedian - 268ms
+    server: 178.93.212.96
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 加拿大3|@ripaojiedian - 257ms
+    server: 178.93.212.143
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: "🇨🇦 加拿大 | CAN #3 - 195ms"
+    server: 178.93.212.144
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸US_1|1.6MB/s - 185ms
+    server: 173.232.182.96
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: "🇺🇸 美国 | USA #11 - 233ms"
+    server: 40.27.216.9
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸US_3|3.3MB/s - 189ms
+    server: 76.9.109.9
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸US_7|3.3MB/s - 183ms
+    server: 173.232.182.132
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_10|1.2MB/s - 189ms
+    server: 173.232.182.78
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦CA_5|1.1MB/s - 260ms
+    server: 178.93.212.125
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦CA_6|1.4MB/s - 260ms
+    server: 178.93.212.231
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦CA_8|2.2MB/s - 258ms
+    server: 178.93.212.222
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: raw
+    skip-cert-verify: true
+  - name: 🇨🇦CA_9|1.6MB/s - 272ms
+    server: 178.93.212.170
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: "🇺🇸 美国 | USA #7 - 186ms"
+    server: 76.9.109.72
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇨🇦 加拿大 | CAN #5 - 201ms"
+    server: 178.93.212.99
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦 加拿大 | CAN 7 - 270ms
+    server: 178.93.212.161
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦 加拿大 | CAN 8 - 256ms
+    server: 178.93.212.177
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA - 184ms
+    server: 173.232.182.114
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 2 - 139ms
+    server: 45.43.192.87
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 4 - 233ms
+    server: 76.9.109.6
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 5 - 252ms
+    server: 158.173.6.208
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 6 - 257ms
+    server: 158.173.6.8
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 10 - 190ms
+    server: 173.232.182.62
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 15 - 231ms
+    server: 76.9.109.78
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 16 - 126ms
+    server: 172.252.128.26
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 17 - 186ms
+    server: 173.232.182.80
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: "🇨🇦 加拿大 | CAN #8 - 259ms"
+    server: 178.93.212.150
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: raw
+    skip-cert-verify: true
+  - name: vless-e33xr.qzz.io - 85ms
+    server: e33xr.qzz.io
+    port: 80
+    udp: true
+    type: vless
+    uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
+    tls: false
+    servername: e33xr.qzz.io
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /
+      headers:
+        Host: e33xr.qzz.io
+  - name: アメリカ - 69ms
+    server: 172.66.47.45
+    port: 443
+    udp: true
+    type: vless
+    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+    tls: true
+    servername: EZAcCESS-pROjECt-F62c30.PAGES.dEv
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=?ed=2560
+      headers:
+        Host: ezaccess-project-f62c30.pages.dev
+  - name: United States/San Francisco [TG] - 89ms
+    server: 104.17.3.81
+    port: 443
+    udp: true
+    type: vless
+    uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+    tls: true
+    servername: nautica-cff.kloningstrife002.workers.dev
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /138.2.74.219-28616
+      headers:
+        Host: nautica-cff.kloningstrife002.workers.dev
+  - name: "United States/San Francisco [TG] #2 - 74ms"
+    server: 172.67.160.192
+    port: 443
+    udp: true
+    type: vless
+    uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+    tls: true
+    servername: nuclear.us.kg
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /free/103.101.153.32:443
+      headers:
+        Host: nuclear.us.kg
+  - name: "United States/San Francisco [TG] #4 - 72ms"
+    server: 172.67.208.235
+    port: 2096
+    udp: true
+    type: vless
+    uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+    tls: true
+    servername: courses.mftplus.qzz.io
+    network: ws
+    flow: ""
+    skip-cert-verify: true
+    ws-opts:
+      path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+      headers:
+        Host: courses.mftplus.qzz.io
+  - name: United States/Chicago [GH:barry-far/V2ray-config] - 215ms
+    server: 67.220.73.247
+    port: 443
+    udp: true
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: DGjtV63aPW3E
+  - name: United States/Phoenix [GH:barry-far/V2ray-config] - 136ms
+    server: 173.244.56.6
+    port: 443
+    udp: true
+    type: ss
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #3 - 194ms"
+    server: 178.93.212.72
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸US_4|1.8MB/s - 262ms
+    server: 40.27.216.81
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇲🇽 墨西哥 | MEX #1 - 224ms"
+    server: 151.242.20.18
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸US_6|2.4MB/s - 328ms
+    server: 40.27.216.6
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_8|1.4MB/s - 137ms
+    server: 176.126.194.17
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦CA_2|3.3MB/s - 261ms
+    server: 178.93.212.204
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_12|1.7MB/s - 135ms
+    server: 176.126.194.6
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 2 - 184ms
+    server: 173.232.182.141
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦CA_5|2.1MB/s - 336ms
+    server: 178.93.212.80
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_25|1.8MB/s - 194ms
+    server: 76.9.109.27
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇨🇦CA_6|1.8MB/s - 259ms
+    server: 178.93.212.24
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: raw
+    skip-cert-verify: true
+  - name: "🇺🇸 美国 | USA 4 - 233ms #2"
+    server: 139.64.165.128
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 5 - 231ms
+    server: 76.9.109.26
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 8 - 242ms
+    server: 76.9.109.44
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1626... - 193ms #2"
+    server: 178.93.212.216
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🏳[www.v2nodes.com] ss- #18 - 265ms"
+    server: 185.155.103.209
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸US_3|1.5MB/s - 309ms
+    server: 40.27.216.60
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_4|1.6MB/s - 187ms
+    server: 173.232.182.60
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_8|2.0MB/s - 333ms
+    server: 40.27.216.78
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇨🇦 加拿大 | CAN - 260ms
+    server: 178.93.212.213
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇬🇧 英国 | GBR 2 - 144ms
+    server: 176.126.192.6
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: "🇺🇸 美国 | USA #2 - 182ms"
+    server: 158.173.6.209
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: 🇺🇸 美国 | USA 3 - 271ms
+    server: 173.249.164.33
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 4 - 185ms
+    server: 69.10.173.62
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 11 - 347ms
+    server: 40.27.216.24
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: "🇨🇦 加拿大 | CAN #1 - 259ms"
+    server: 178.93.212.152
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: raw
+    skip-cert-verify: true
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 97ms"
     server: 104.26.14.111
     port: 2096
     udp: true
@@ -1449,108 +1167,28 @@ proxies:
       path: /novels/torrent/teacher/pasargadcofp=firefox
       headers:
         Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-  - name: 🇺🇸US_2|1.0MB/s - 129ms
-    server: 185.122.130.9
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1625... #2 - 198ms"
+    server: 178.93.212.189
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #1 - 309ms"
-    server: 8.209.245.25
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #2 - 311ms"
-    server: 8.216.16.102
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #5 - 314ms"
-    server: 8.216.14.14
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #6 - 315ms"
-    server: 8.216.17.52
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #9 - 308ms"
-    server: 8.216.9.42
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #20 - 312ms"
-    server: 8.209.249.190
-    port: 5555
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-  - name: 🇺🇸[www.v2nodes.com] ss-US-1626... - 264ms
-    server: 185.155.103.209
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 191ms"
+    server: 76.9.109.45
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 173ms"
-    server: 158.173.6.209
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 185ms"
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 184ms"
     server: 68.67.199.225
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #6 - 266ms"
-    server: 23.175.145.172
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇸🇬[www.v2nodes.com] trojan-SG-... #1 - 83ms"
-    server: www.wto.org
-    port: 8443
-    udp: true
-    type: trojan
-    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-    sni: jiangjc.pages.dev
-    network: ws
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-      headers:
-        Host: jiangjc.pages.dev
-  - name: 🇺🇸US_10|1.5MB/s - 193ms
-    server: 95.215.201.8
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸US_11|4.1MB/s - 186ms
+  - name: 🇺🇸US_6|2.0MB/s - 190ms
     server: 173.232.182.143
     port: 1270
     udp: true
@@ -1561,8 +1199,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇨🇦CA_2|3.3MB/s - 255ms
-    server: 178.93.212.204
+  - name: 🇺🇸US_12|1.3MB/s - 136ms
+    server: 176.126.194.15
     port: 11371
     udp: true
     type: vmess
@@ -1572,8 +1210,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸US_14|1.2MB/s - 135ms
-    server: 176.126.194.6
+  - name: 🇨🇦CA_1|1.3MB/s - 259ms
+    server: 178.93.212.51
     port: 11371
     udp: true
     type: vmess
@@ -1583,37 +1221,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸US_19|1.1MB/s - 135ms
-    server: 45.43.206.89
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸US_30|1.4MB/s - 252ms
-    server: 45.86.51.17
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: "🇨🇦 加拿大 | CAN #1 - 195ms"
-    server: 178.93.212.117
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸 美国 | USA 5 - 254ms
-    server: 45.86.51.15
+  - name: 🇺🇸US_22|1.3MB/s - 193ms
+    server: 173.232.182.6
     port: 11371
     udp: true
     type: vmess
@@ -1623,8 +1232,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 7 - 327ms
-    server: 62.169.132.8
+  - name: 🇨🇦 加拿大 | CAN 4 - 256ms
+    server: 178.93.212.62
     port: 1270
     udp: true
     type: vmess
@@ -1634,8 +1243,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 13 - 265ms
-    server: 104.247.222.33
+  - name: 🇨🇦 加拿大 | CAN 6 - 262ms
+    server: 178.93.212.6
     port: 11371
     udp: true
     type: vmess
@@ -1645,9 +1254,9 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 14 - 186ms
-    server: 173.232.182.179
-    port: 1270
+  - name: 🇨🇦 加拿大 | CAN 9 - 264ms
+    server: 178.93.212.132
+    port: 11371
     udp: true
     type: vmess
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1656,114 +1265,55 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: United States/Chicago [GH:SoliSpirit/v2ray-configs] - 157ms
-    server: 67.220.73.247
-    port: 443
-    udp: true
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: DGjtV63aPW3E
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1625... #1 - 104ms"
-    server: 176.126.194.45
+  - name: "🇺🇸 美国 | USA #2 - 184ms"
+    server: 76.9.109.18
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 284ms"
-    server: 176.116.35.18
-    port: 19999
+  - name: 🇺🇸 美国 | USA 3 - 231ms
+    server: 76.9.109.15
+    port: 11371
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 325ms"
-    server: 167.88.61.163
-    port: 19999
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 4 - 314ms
+    server: 193.151.160.15
+    port: 11371
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #6 - 194ms"
-    server: 172.111.38.170
-    port: 19999
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸 美国 | USA 6 - 235ms
+    server: 76.9.109.60
+    port: 11371
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #8 - 241ms"
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: "🇺🇸 美国 | USA #8 - 245ms"
     server: 62.169.132.9
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #9 - 205ms"
-    server: 38.91.101.225
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #10 - 301ms"
-    server: 216.106.182.85
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #11 - 221ms"
-    server: 38.91.100.30
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #12 - 288ms"
-    server: 23.175.145.21
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #13 - 178ms"
-    server: 38.64.138.119
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1626... #14 - 206ms"
-    server: 172.111.38.94
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸 美国 | USA - 138ms
-    server: 45.43.192.24
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 2 - 245ms
-    server: 68.67.199.222
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 5 - 332ms
-    server: 169.197.140.219
+  - name: 🇺🇸 美国 | USA 17 - 306ms
+    server: 62.169.132.208
     port: 1270
     udp: true
     type: vmess
@@ -1773,19 +1323,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 7 - 186ms
-    server: 45.86.48.6
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 10 - 314ms
-    server: 45.129.133.208
+  - name: US【高速节点：https://vip.a3f.xyz】6 - 235ms
+    server: 76.9.109.53
     port: 1270
     udp: true
     type: vmess
@@ -1795,14 +1334,154 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇨🇦[www.v2nodes.com] ss-CA-1625... - 193ms
-    server: 178.93.212.72
+  - name: CA【高速节点：https://vip.a3f.xyz】9 - 260ms
+    server: 178.93.212.224
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: UN【高速节点：https://vip.a3f.xyz】110 - 193ms
+    server: 178.93.212.225
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇲🇽 墨西哥 | MEX - 284ms
+  - name: UN【高速节点：https://vip.a3f.xyz】115 - 103ms
+    server: 158.173.4.209
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: UN【高速节点：https://vip.a3f.xyz】119 - 187ms
+    server: 76.9.109.54
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: UN【高速节点：https://vip.a3f.xyz】147 - 188ms
+    server: 76.9.109.63
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: UN【高速节点：https://vip.a3f.xyz】148 - 260ms
+    server: 178.93.212.114
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: UN【高速节点：https://vip.a3f.xyz】149 - 269ms
+    server: 178.93.212.71
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: UN【高速节点：https://vip.a3f.xyz】152 - 264ms
+    server: 178.93.212.233
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: UN【高速节点：https://vip.a3f.xyz】176 - 198ms
+    server: 178.93.212.27
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: UN【高速节点：https://vip.a3f.xyz】177 - 201ms
+    server: 178.93.212.90
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: UN【高速节点：https://vip.a3f.xyz】179 - 232ms
+    server: 40.27.216.45
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: CA【高速节点：https://vip.a3f.xyz】194 - 197ms
+    server: 178.93.212.234
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: CA【高速节点：https://vip.a3f.xyz】211 - 260ms
+    server: 178.93.212.98
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: CA【高速节点：https://vip.a3f.xyz】215 - 261ms
+    server: 178.93.212.123
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: UN【高速节点：https://vip.a3f.xyz】221 - 262ms
+    server: 178.93.212.105
+    port: 11371
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: UN【高速节点：https://vip.a3f.xyz】242 - 194ms
+    server: 178.93.212.135
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: UN【高速节点：https://vip.a3f.xyz】244 - 239ms
+    server: 178.93.212.207
+    port: 19999
+    udp: true
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: UN【高速节点：https://vip.a3f.xyz】253 - 289ms
     server: 151.242.20.15
     port: 11371
     udp: true
@@ -1813,61 +1492,14 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 2 - 244ms
-    server: 68.67.199.197
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 10 - 230ms
-    server: 76.9.109.6
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: UN【高速节点：https://vip.a3f.xyz】50 - 331ms
-    server: 40.27.216.53
-    port: 1270
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: UN【高速节点：https://vip.a3f.xyz】103 - 192ms
-    server: 178.93.212.18
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: UN【高速节点：https://vip.a3f.xyz】113 - 217ms
-    server: 151.242.20.18
-    port: 19999
-    udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: UN【高速节点：https://vip.a3f.xyz】234 - 262ms
+  - name: UN【高速节点：https://vip.a3f.xyz】264 - 277ms
     server: 185.155.103.9
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: UN【高速节点：https://vip.a3f.xyz】262 - 239ms
+  - name: UN【高速节点：https://vip.a3f.xyz】285 - 245ms
     server: 76.9.109.33
     port: 11371
     udp: true
@@ -1878,8 +1510,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸US_12|2.4MB/s - 188ms
-    server: 173.232.182.105
+  - name: 🇺🇸US_11|2.7MB/s - 241ms
+    server: 76.9.109.69
     port: 11371
     udp: true
     type: vmess
@@ -1889,8 +1521,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 6 - 342ms
-    server: 169.197.140.212
+  - name: 🇨🇦 加拿大 | CAN 2 - 258ms
+    server: 178.93.212.188
     port: 1270
     udp: true
     type: vmess
@@ -1900,8 +1532,8 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 11 - 267ms
-    server: 38.91.100.98
+  - name: 🇲🇽 墨西哥 | MEX 2 - 289ms
+    server: 151.242.20.35
     port: 1270
     udp: true
     type: vmess
@@ -1911,26 +1543,15 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: 🇺🇸 美国 | USA 16 - 283ms
-    server: 193.151.161.15
-    port: 11371
-    udp: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    skip-cert-verify: true
-  - name: "🇺🇸 美国 | USA #19 - 181ms"
-    server: 68.67.199.171
+  - name: "🇺🇸 美国 | USA #4 - 205ms"
+    server: 157.254.251.9
     port: 19999
     udp: true
     type: ss
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 🇺🇸 美国 | USA 23 - 137ms
-    server: 45.43.206.125
+  - name: 🇺🇸 美国 | USA 11 - 191ms
+    server: 173.232.182.107
     port: 1270
     udp: true
     type: vmess
@@ -1940,229 +1561,192 @@ proxies:
     tls: true
     network: tcp
     skip-cert-verify: true
-  - name: "🇺🇸 美国 | USA #25 - 203ms"
-    server: 157.254.251.18
-    port: 19999
+  - name: 🇺🇸 美国 | USA 14 - 230ms
+    server: 76.9.109.62
+    port: 1270
     udp: true
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
+  - name: 🇺🇸US_4|2.1MB/s - 131ms
+    server: 176.126.194.44
+    port: 1270
+    udp: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    skip-cert-verify: true
 proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
-      - GB VMESS-01 | free-nodes - 259ms
-      - US VMESS-08 | free-nodes - 190ms
-      - US VMESS-10 | free-nodes - 188ms
-      - US VMESS-12 | free-nodes - 326ms
-      - US VMESS-13 | free-nodes - 191ms
-      - GB VMESS-14 | free-nodes - 257ms
-      - US SS-06 | free-nodes - 266ms
-      - GB VMESS-07 | free-nodes - 264ms
-      - GB SS-09 | free-nodes - 194ms
-      - 罗马尼亚 V2CROSS.COM - 130ms
+      - GB SS-01 | free-nodes - 216ms
+      - GB VMESS-03 | free-nodes - 293ms
+      - US VMESS-05 | free-nodes - 186ms
+      - US SS-06 | free-nodes - 260ms
+      - GB VMESS-07 | free-nodes - 269ms
+      - GB SS-09 | free-nodes - 200ms
+      - 美国 V2CROSS.COM - 186ms
+      - 丹麦+V2CROSS.COM - 180ms
+      - 美国 V2CROSS.COM - 189ms
+      - 乌克兰 V2CROSS.COM - 252ms
       - 乌克兰 V2CROSS.COM - 261ms
-      - 乌克兰 V2CROSS.COM - 263ms
-      - 乌克兰 V2CROSS.COM - 256ms
-      - 美国+联合航空通信网络(北部通用) - 187ms
-      - 🇺🇸_美国 (86) - 132ms
-      - 🇺🇸_美国 (87) - 134ms
-      - 🇺🇸_美国 (88) - 132ms
-      - 🇺🇸_美国 (92) - 132ms
-      - 🇺🇸_美国 (96) - 136ms
-      - 🇺🇸_美国 (102) - 133ms
-      - 🇺🇸_美国 (103) - 135ms
-      - 🇺🇸_美国 (110) - 187ms
-      - 🇺🇸_美国 (111) - 183ms
-      - 🇺🇸_美国 (113) - 184ms
-      - 🇺🇸_美国 (116) - 189ms
-      - 🇺🇸_美国 (119) - 189ms
-      - 🇺🇸_美国 (120) - 186ms
-      - 🇺🇸_美国 (122) - 190ms
-      - 🇺🇸_美国 (124) - 187ms
-      - 🇺🇸_美国 (127) - 194ms
-      - 🇺🇸_美国 (133) - 243ms
-      - 🇺🇸_美国 (134) - 232ms
-      - 🇺🇸_美国 (136) - 184ms
-      - 🇺🇸_美国 (138) - 183ms
-      - 🇺🇸_美国 (152) - 190ms
-      - 🇺🇸_美国 (157) - 229ms
-      - 🇺🇸_美国 (158) - 185ms
-      - 🇺🇸_美国 (161) - 308ms
-      - 🇺🇸_美国 (168) - 189ms
-      - 🇺🇸_美国 (174) - 348ms
-      - 🇺🇸_美国 (178) - 242ms
-      - 🇺🇸_美国 (180) - 313ms
-      - 🇨🇦_加拿大 (10) - 256ms
-      - 🇨🇦_加拿大 (11) - 260ms
-      - 🇨🇦_加拿大 (13) - 263ms
-      - 🇺🇸_美国 (181) - 245ms
-      - 🇨🇦_加拿大 (15) - 261ms
-      - 🇨🇦_加拿大 (16) - 257ms
-      - 🇨🇦_加拿大 (17) - 257ms
-      - 🇨🇦_加拿大 (19) - 262ms
-      - 🇨🇦_加拿大 (20) - 256ms
-      - 🇨🇦_加拿大 (23) - 287ms
-      - 🇨🇦_加拿大 (25) - 256ms
-      - 🇨🇦_加拿大 (27) - 258ms
-      - 🇨🇦_加拿大 (29) - 259ms
-      - 🇨🇦_加拿大 (30) - 260ms
-      - 🇨🇦_加拿大 (32) - 260ms
-      - 🇨🇦_加拿大 (36) - 258ms
-      - 🇺🇸_美国 (184) - 191ms
-      - 🇨🇦_加拿大 (37) - 260ms
-      - 🇨🇦_加拿大 (42) - 259ms
-      - 🇨🇦_加拿大 (43) - 255ms
-      - 🇺🇸_美国 (185) - 187ms
-      - 🇨🇦_加拿大 (44) - 260ms
-      - 🇨🇦_加拿大 (47) - 265ms
-      - 🇨🇦_加拿大 (48) - 261ms
-      - 🇨🇦_加拿大 (49) - 263ms
-      - 🇺🇸_美国 (187) - 236ms
-      - 🇨🇦_加拿大 (52) - 263ms
-      - 🇨🇦_加拿大 (63) - 252ms
-      - 🇨🇦_加拿大 (64) - 268ms
-      - 🇨🇦_加拿大 (69) - 259ms
-      - 🇨🇦_加拿大 (77) - 264ms
-      - 🇺🇸_美国 - 40ms
-      - 🇹🇼_台湾 - 283ms
-      - 🇹🇼_台湾 (2) - 284ms
-      - 🇺🇸_美国 (2) - 30ms
-      - 🇺🇸_美国 (3) - 127ms
-      - 🇺🇸_美国 (4) - 100ms
-      - 🇺🇸_美国 (5) - 102ms
-      - 🇺🇸_美国 (6) - 100ms
-      - 🇺🇸_美国 (7) - 91ms
-      - 🇺🇸_美国 (8) - 138ms
-      - 🇺🇸_美国 (9) - 200ms
-      - 🇺🇸_美国 (15) - 161ms
-      - 🇺🇸_美国 (16) - 186ms
-      - 🇺🇸_美国 (17) - 242ms
-      - 🇺🇸_美国 (18) - 100ms
-      - 🇺🇸_美国 (19) - 195ms
-      - 🇺🇸_美国 (20) - 187ms
-      - 🇨🇦_加拿大 - 201ms
-      - 🇺🇸_美国 (21) - 305ms
-      - 🇨🇦_加拿大 (2) - 192ms
-      - 🇺🇸_美国 (22) - 191ms
-      - 🇺🇸_美国 (23) - 102ms
-      - 🇺🇸_美国 (27) - 218ms
-      - 🇺🇸_美国 (28) - 192ms
-      - 🇨🇦_加拿大 (3) - 197ms
-      - 🇨🇦_加拿大 (4) - 193ms
-      - 🇨🇦_加拿大 (5) - 197ms
-      - 🇨🇦_加拿大 (6) - 196ms
-      - 🇺🇸_美国 (31) - 213ms
-      - 🇺🇸_美国 (32) - 189ms
-      - 🇺🇸_美国 (48) - 200ms
-      - 🇺🇸_美国 (51) - 56ms
-      - 🇺🇸_美国 (53) - 275ms
-      - 🇺🇸_美国 (57) - 182ms
-      - 🇺🇸_美国 (61) - 264ms
-      - 🇺🇸_美国 (62) - 260ms
-      - 🇺🇸_美国 (63) - 197ms
-      - 🇺🇸_美国 (64) - 216ms
-      - 🇺🇸_美国 (65) - 190ms
-      - 🇺🇸_美国 (66) - 98ms
-      - 🇺🇸_美国 (67) - 101ms
-      - 🇺🇸_美国 (72) - 297ms
-      - 🇺🇸_美国 (73) - 112ms
-      - 🇺🇸_美国 (74) - 192ms
-      - 🇺🇸_美国 (77) - 222ms
-      - 🇨🇦_加拿大 (7) - 192ms
-      - 🇺🇸_美国 (83) - 191ms
-      - 🇨🇦_加拿大 (9) - 194ms
-      - 🇺🇸_美国 (98) - 99ms
-      - 🇺🇸_美国 (125) - 189ms
-      - 🇺🇸_美国 (135) - 268ms
-      - 🇺🇸_美国 (137) - 185ms
-      - 🇺🇸_美国 (145) - 195ms
-      - 🇺🇸_美国 (148) - 194ms
-      - 🇺🇸_美国 (149) - 190ms
-      - 🇺🇸_美国 (155) - 191ms
-      - 🇺🇸_美国 (160) - 256ms
-      - 🇺🇸_美国 (170) - 251ms
-      - 🇺🇸_美国 (176) - 263ms
-      - 🇺🇸_美国 (177) - 239ms
-      - 🇺🇸_美国 (182) - 262ms
-      - 🇨🇦_加拿大 (18) - 195ms
-      - 🇨🇦_加拿大 (21) - 197ms
-      - 🇨🇦_加拿大 (33) - 199ms
-      - 🇺🇸_美国 (183) - 186ms
-      - 🇨🇦_加拿大 (45) - 206ms
-      - 🇨🇦_加拿大 (50) - 203ms
-      - 🇺🇸_美国 (186) - 248ms
-      - 🇨🇦_加拿大 (61) - 213ms
-      - 🇨🇦_加拿大 (66) - 197ms
-      - Canada - 228ms
-      - USA - 79ms
-      - United+States - 99ms
-      - 🇲🇽MX_1|2.5MB/s - 220ms
-      - 🇳🇱NL_6|1.5MB/s - 83ms
-      - 🇩🇪DE_35|3.0MB/s - 74ms
-      - United+States - 133ms
-      - vless-162.159.152.205 - 98ms
-      - United States - 205ms
-      - United States - 288ms
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 93ms"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #3 - 66ms"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #2 - 104ms"
-      - 🇺🇸US_2|1.0MB/s - 129ms
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #1 - 309ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #2 - 311ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #5 - 314ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #6 - 315ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #9 - 308ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #20 - 312ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1626... - 264ms
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 173ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 185ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #6 - 266ms"
-      - "🇸🇬[www.v2nodes.com] trojan-SG-... #1 - 83ms"
-      - 🇺🇸US_10|1.5MB/s - 193ms
-      - 🇺🇸US_11|4.1MB/s - 186ms
-      - 🇨🇦CA_2|3.3MB/s - 255ms
-      - 🇺🇸US_14|1.2MB/s - 135ms
-      - 🇺🇸US_19|1.1MB/s - 135ms
-      - 🇺🇸US_30|1.4MB/s - 252ms
-      - "🇨🇦 加拿大 | CAN #1 - 195ms"
-      - 🇺🇸 美国 | USA 5 - 254ms
-      - 🇺🇸 美国 | USA 7 - 327ms
-      - 🇺🇸 美国 | USA 13 - 265ms
-      - 🇺🇸 美国 | USA 14 - 186ms
-      - United States/Chicago [GH:SoliSpirit/v2ray-configs] - 157ms
-      - "🇬🇧[www.v2nodes.com] ss-GB-1625... #1 - 104ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 284ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 325ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #6 - 194ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #8 - 241ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #9 - 205ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #10 - 301ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #11 - 221ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #12 - 288ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #13 - 178ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #14 - 206ms"
-      - 🇺🇸 美国 | USA - 138ms
-      - 🇺🇸 美国 | USA 2 - 245ms
-      - 🇺🇸 美国 | USA 5 - 332ms
-      - 🇺🇸 美国 | USA 7 - 186ms
-      - 🇺🇸 美国 | USA 10 - 314ms
-      - 🇨🇦[www.v2nodes.com] ss-CA-1625... - 193ms
-      - 🇲🇽 墨西哥 | MEX - 284ms
-      - 🇺🇸 美国 | USA 2 - 244ms
-      - 🇺🇸 美国 | USA 10 - 230ms
-      - UN【高速节点：https://vip.a3f.xyz】50 - 331ms
-      - UN【高速节点：https://vip.a3f.xyz】103 - 192ms
-      - UN【高速节点：https://vip.a3f.xyz】113 - 217ms
-      - UN【高速节点：https://vip.a3f.xyz】234 - 262ms
-      - UN【高速节点：https://vip.a3f.xyz】262 - 239ms
-      - 🇺🇸US_12|2.4MB/s - 188ms
-      - 🇺🇸 美国 | USA 6 - 342ms
-      - 🇺🇸 美国 | USA 11 - 267ms
-      - 🇺🇸 美国 | USA 16 - 283ms
-      - "🇺🇸 美国 | USA #19 - 181ms"
-      - 🇺🇸 美国 | USA 23 - 137ms
-      - "🇺🇸 美国 | USA #25 - 203ms"
+      - 乌克兰 V2CROSS.COM - 255ms
+      - 美国 V2CROSS.COM - 188ms
+      - 美国 V2CROSS.COM - 190ms
+      - 丹麦 V2CROSS.COM - 132ms
+      - 美国+ - 254ms
+      - 伊朗+V2CROSS.COM - 223ms
+      - "美国 V2CROSS.COM - 190ms #2"
+      - vless-162.159.152.205 - 103ms
+      - 🇺🇸US_1|2.3MB/s - 322ms
+      - 🇺🇸US_2|1.2MB/s - 189ms
+      - 🇺🇸US_5|1.2MB/s - 131ms
+      - 🇺🇸US_6|1.7MB/s - 132ms
+      - 🇺🇸US_7|2.0MB/s - 135ms
+      - 🇺🇸US_8|1.1MB/s - 133ms
+      - 🇨🇦CA_1|1021KB/s - 272ms
+      - 🇺🇸US_9|2.0MB/s - 350ms
+      - 🇺🇸US_11|1.4MB/s - 188ms
+      - 🇨🇦CA_2|1.4MB/s - 195ms
+      - 🇺🇸US_12|1.5MB/s - 184ms
+      - 🇨🇦CA_3|2.0MB/s - 258ms
+      - 🇺🇸US_19|3.0MB/s - 192ms
+      - EUA - 313ms
+      - United States - 181ms
+      - vless-medium.com - 79ms
+      - 🇸🇬[www.v2nodes.com] vless-SG-2... - 81ms
+      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 69ms"
+      - 🇨🇦[www.v2nodes.com] ss-CA-1626... - 193ms
+      - "🇨🇦[www.v2nodes.com] ss-CA-1626... #1 - 196ms"
+      - "🇨🇦CA_2|1.4MB/s - 195ms #2"
+      - 🇨🇦CA_1|2.2MB/s - 196ms
+      - "🇨🇦[www.v2nodes.com] ss-CA-1625... #3 - 196ms"
+      - 🇨🇦[www.v2nodes.com] ss-CA-1538... - 235ms
+      - 🇬🇧[www.v2nodes.com] ss-GB-1626... - 110ms
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #3 - 316ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #4 - 314ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #5 - 321ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #8 - 308ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #12 - 316ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #14 - 313ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #20 - 319ms"
+      - 🇺🇸[www.v2nodes.com] ss-US-1626... - 188ms
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 236ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 262ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 233ms"
+      - "🇸🇬[www.v2nodes.com] trojan-SG-... #1 - 103ms"
+      - 加拿大2|@ripaojiedian - 268ms
+      - 加拿大3|@ripaojiedian - 257ms
+      - "🇨🇦 加拿大 | CAN #3 - 195ms"
+      - 🇺🇸US_1|1.6MB/s - 185ms
+      - "🇺🇸 美国 | USA #11 - 233ms"
+      - 🇺🇸US_3|3.3MB/s - 189ms
+      - 🇺🇸US_7|3.3MB/s - 183ms
+      - 🇺🇸US_10|1.2MB/s - 189ms
+      - 🇨🇦CA_5|1.1MB/s - 260ms
+      - 🇨🇦CA_6|1.4MB/s - 260ms
+      - 🇨🇦CA_8|2.2MB/s - 258ms
+      - 🇨🇦CA_9|1.6MB/s - 272ms
+      - "🇺🇸 美国 | USA #7 - 186ms"
+      - "🇨🇦 加拿大 | CAN #5 - 201ms"
+      - 🇨🇦 加拿大 | CAN 7 - 270ms
+      - 🇨🇦 加拿大 | CAN 8 - 256ms
+      - 🇺🇸 美国 | USA - 184ms
+      - 🇺🇸 美国 | USA 2 - 139ms
+      - 🇺🇸 美国 | USA 4 - 233ms
+      - 🇺🇸 美国 | USA 5 - 252ms
+      - 🇺🇸 美国 | USA 6 - 257ms
+      - 🇺🇸 美国 | USA 10 - 190ms
+      - 🇺🇸 美国 | USA 15 - 231ms
+      - 🇺🇸 美国 | USA 16 - 126ms
+      - 🇺🇸 美国 | USA 17 - 186ms
+      - "🇨🇦 加拿大 | CAN #8 - 259ms"
+      - vless-e33xr.qzz.io - 85ms
+      - アメリカ - 69ms
+      - United States/San Francisco [TG] - 89ms
+      - "United States/San Francisco [TG] #2 - 74ms"
+      - "United States/San Francisco [TG] #4 - 72ms"
+      - United States/Chicago [GH:barry-far/V2ray-config] - 215ms
+      - United States/Phoenix [GH:barry-far/V2ray-config] - 136ms
+      - "🇨🇦[www.v2nodes.com] ss-CA-1625... #3 - 194ms"
+      - 🇺🇸US_4|1.8MB/s - 262ms
+      - "🇲🇽 墨西哥 | MEX #1 - 224ms"
+      - 🇺🇸US_6|2.4MB/s - 328ms
+      - 🇺🇸US_8|1.4MB/s - 137ms
+      - 🇨🇦CA_2|3.3MB/s - 261ms
+      - 🇺🇸US_12|1.7MB/s - 135ms
+      - 🇺🇸 美国 | USA 2 - 184ms
+      - 🇨🇦CA_5|2.1MB/s - 336ms
+      - 🇺🇸US_25|1.8MB/s - 194ms
+      - 🇨🇦CA_6|1.8MB/s - 259ms
+      - "🇺🇸 美国 | USA 4 - 233ms #2"
+      - 🇺🇸 美国 | USA 5 - 231ms
+      - 🇺🇸 美国 | USA 8 - 242ms
+      - "🇨🇦[www.v2nodes.com] ss-CA-1626... - 193ms #2"
+      - "🏳[www.v2nodes.com] ss- #18 - 265ms"
+      - 🇺🇸US_3|1.5MB/s - 309ms
+      - 🇺🇸US_4|1.6MB/s - 187ms
+      - 🇺🇸US_8|2.0MB/s - 333ms
+      - 🇨🇦 加拿大 | CAN - 260ms
+      - 🇬🇧 英国 | GBR 2 - 144ms
+      - "🇺🇸 美国 | USA #2 - 182ms"
+      - 🇺🇸 美国 | USA 3 - 271ms
+      - 🇺🇸 美国 | USA 4 - 185ms
+      - 🇺🇸 美国 | USA 11 - 347ms
+      - "🇨🇦 加拿大 | CAN #1 - 259ms"
+      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 97ms"
+      - "🇨🇦[www.v2nodes.com] ss-CA-1625... #2 - 198ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 191ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 184ms"
+      - 🇺🇸US_6|2.0MB/s - 190ms
+      - 🇺🇸US_12|1.3MB/s - 136ms
+      - 🇨🇦CA_1|1.3MB/s - 259ms
+      - 🇺🇸US_22|1.3MB/s - 193ms
+      - 🇨🇦 加拿大 | CAN 4 - 256ms
+      - 🇨🇦 加拿大 | CAN 6 - 262ms
+      - 🇨🇦 加拿大 | CAN 9 - 264ms
+      - "🇺🇸 美国 | USA #2 - 184ms"
+      - 🇺🇸 美国 | USA 3 - 231ms
+      - 🇺🇸 美国 | USA 4 - 314ms
+      - 🇺🇸 美国 | USA 6 - 235ms
+      - "🇺🇸 美国 | USA #8 - 245ms"
+      - 🇺🇸 美国 | USA 17 - 306ms
+      - US【高速节点：https://vip.a3f.xyz】6 - 235ms
+      - CA【高速节点：https://vip.a3f.xyz】9 - 260ms
+      - UN【高速节点：https://vip.a3f.xyz】110 - 193ms
+      - UN【高速节点：https://vip.a3f.xyz】115 - 103ms
+      - UN【高速节点：https://vip.a3f.xyz】119 - 187ms
+      - UN【高速节点：https://vip.a3f.xyz】147 - 188ms
+      - UN【高速节点：https://vip.a3f.xyz】148 - 260ms
+      - UN【高速节点：https://vip.a3f.xyz】149 - 269ms
+      - UN【高速节点：https://vip.a3f.xyz】152 - 264ms
+      - UN【高速节点：https://vip.a3f.xyz】176 - 198ms
+      - UN【高速节点：https://vip.a3f.xyz】177 - 201ms
+      - UN【高速节点：https://vip.a3f.xyz】179 - 232ms
+      - CA【高速节点：https://vip.a3f.xyz】194 - 197ms
+      - CA【高速节点：https://vip.a3f.xyz】211 - 260ms
+      - CA【高速节点：https://vip.a3f.xyz】215 - 261ms
+      - UN【高速节点：https://vip.a3f.xyz】221 - 262ms
+      - UN【高速节点：https://vip.a3f.xyz】242 - 194ms
+      - UN【高速节点：https://vip.a3f.xyz】244 - 239ms
+      - UN【高速节点：https://vip.a3f.xyz】253 - 289ms
+      - UN【高速节点：https://vip.a3f.xyz】264 - 277ms
+      - UN【高速节点：https://vip.a3f.xyz】285 - 245ms
+      - 🇺🇸US_11|2.7MB/s - 241ms
+      - 🇨🇦 加拿大 | CAN 2 - 258ms
+      - 🇲🇽 墨西哥 | MEX 2 - 289ms
+      - "🇺🇸 美国 | USA #4 - 205ms"
+      - 🇺🇸 美国 | USA 11 - 191ms
+      - 🇺🇸 美国 | USA 14 - 230ms
+      - 🇺🇸US_4|2.1MB/s - 131ms
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -2170,217 +1754,165 @@ proxy-groups:
     type: select
     proxies:
       - Auto Select
-      - GB VMESS-01 | free-nodes - 259ms
-      - US VMESS-08 | free-nodes - 190ms
-      - US VMESS-10 | free-nodes - 188ms
-      - US VMESS-12 | free-nodes - 326ms
-      - US VMESS-13 | free-nodes - 191ms
-      - GB VMESS-14 | free-nodes - 257ms
-      - US SS-06 | free-nodes - 266ms
-      - GB VMESS-07 | free-nodes - 264ms
-      - GB SS-09 | free-nodes - 194ms
-      - 罗马尼亚 V2CROSS.COM - 130ms
+      - GB SS-01 | free-nodes - 216ms
+      - GB VMESS-03 | free-nodes - 293ms
+      - US VMESS-05 | free-nodes - 186ms
+      - US SS-06 | free-nodes - 260ms
+      - GB VMESS-07 | free-nodes - 269ms
+      - GB SS-09 | free-nodes - 200ms
+      - 美国 V2CROSS.COM - 186ms
+      - 丹麦+V2CROSS.COM - 180ms
+      - 美国 V2CROSS.COM - 189ms
+      - 乌克兰 V2CROSS.COM - 252ms
       - 乌克兰 V2CROSS.COM - 261ms
-      - 乌克兰 V2CROSS.COM - 263ms
-      - 乌克兰 V2CROSS.COM - 256ms
-      - 美国+联合航空通信网络(北部通用) - 187ms
-      - 🇺🇸_美国 (86) - 132ms
-      - 🇺🇸_美国 (87) - 134ms
-      - 🇺🇸_美国 (88) - 132ms
-      - 🇺🇸_美国 (92) - 132ms
-      - 🇺🇸_美国 (96) - 136ms
-      - 🇺🇸_美国 (102) - 133ms
-      - 🇺🇸_美国 (103) - 135ms
-      - 🇺🇸_美国 (110) - 187ms
-      - 🇺🇸_美国 (111) - 183ms
-      - 🇺🇸_美国 (113) - 184ms
-      - 🇺🇸_美国 (116) - 189ms
-      - 🇺🇸_美国 (119) - 189ms
-      - 🇺🇸_美国 (120) - 186ms
-      - 🇺🇸_美国 (122) - 190ms
-      - 🇺🇸_美国 (124) - 187ms
-      - 🇺🇸_美国 (127) - 194ms
-      - 🇺🇸_美国 (133) - 243ms
-      - 🇺🇸_美国 (134) - 232ms
-      - 🇺🇸_美国 (136) - 184ms
-      - 🇺🇸_美国 (138) - 183ms
-      - 🇺🇸_美国 (152) - 190ms
-      - 🇺🇸_美国 (157) - 229ms
-      - 🇺🇸_美国 (158) - 185ms
-      - 🇺🇸_美国 (161) - 308ms
-      - 🇺🇸_美国 (168) - 189ms
-      - 🇺🇸_美国 (174) - 348ms
-      - 🇺🇸_美国 (178) - 242ms
-      - 🇺🇸_美国 (180) - 313ms
-      - 🇨🇦_加拿大 (10) - 256ms
-      - 🇨🇦_加拿大 (11) - 260ms
-      - 🇨🇦_加拿大 (13) - 263ms
-      - 🇺🇸_美国 (181) - 245ms
-      - 🇨🇦_加拿大 (15) - 261ms
-      - 🇨🇦_加拿大 (16) - 257ms
-      - 🇨🇦_加拿大 (17) - 257ms
-      - 🇨🇦_加拿大 (19) - 262ms
-      - 🇨🇦_加拿大 (20) - 256ms
-      - 🇨🇦_加拿大 (23) - 287ms
-      - 🇨🇦_加拿大 (25) - 256ms
-      - 🇨🇦_加拿大 (27) - 258ms
-      - 🇨🇦_加拿大 (29) - 259ms
-      - 🇨🇦_加拿大 (30) - 260ms
-      - 🇨🇦_加拿大 (32) - 260ms
-      - 🇨🇦_加拿大 (36) - 258ms
-      - 🇺🇸_美国 (184) - 191ms
-      - 🇨🇦_加拿大 (37) - 260ms
-      - 🇨🇦_加拿大 (42) - 259ms
-      - 🇨🇦_加拿大 (43) - 255ms
-      - 🇺🇸_美国 (185) - 187ms
-      - 🇨🇦_加拿大 (44) - 260ms
-      - 🇨🇦_加拿大 (47) - 265ms
-      - 🇨🇦_加拿大 (48) - 261ms
-      - 🇨🇦_加拿大 (49) - 263ms
-      - 🇺🇸_美国 (187) - 236ms
-      - 🇨🇦_加拿大 (52) - 263ms
-      - 🇨🇦_加拿大 (63) - 252ms
-      - 🇨🇦_加拿大 (64) - 268ms
-      - 🇨🇦_加拿大 (69) - 259ms
-      - 🇨🇦_加拿大 (77) - 264ms
-      - 🇺🇸_美国 - 40ms
-      - 🇹🇼_台湾 - 283ms
-      - 🇹🇼_台湾 (2) - 284ms
-      - 🇺🇸_美国 (2) - 30ms
-      - 🇺🇸_美国 (3) - 127ms
-      - 🇺🇸_美国 (4) - 100ms
-      - 🇺🇸_美国 (5) - 102ms
-      - 🇺🇸_美国 (6) - 100ms
-      - 🇺🇸_美国 (7) - 91ms
-      - 🇺🇸_美国 (8) - 138ms
-      - 🇺🇸_美国 (9) - 200ms
-      - 🇺🇸_美国 (15) - 161ms
-      - 🇺🇸_美国 (16) - 186ms
-      - 🇺🇸_美国 (17) - 242ms
-      - 🇺🇸_美国 (18) - 100ms
-      - 🇺🇸_美国 (19) - 195ms
-      - 🇺🇸_美国 (20) - 187ms
-      - 🇨🇦_加拿大 - 201ms
-      - 🇺🇸_美国 (21) - 305ms
-      - 🇨🇦_加拿大 (2) - 192ms
-      - 🇺🇸_美国 (22) - 191ms
-      - 🇺🇸_美国 (23) - 102ms
-      - 🇺🇸_美国 (27) - 218ms
-      - 🇺🇸_美国 (28) - 192ms
-      - 🇨🇦_加拿大 (3) - 197ms
-      - 🇨🇦_加拿大 (4) - 193ms
-      - 🇨🇦_加拿大 (5) - 197ms
-      - 🇨🇦_加拿大 (6) - 196ms
-      - 🇺🇸_美国 (31) - 213ms
-      - 🇺🇸_美国 (32) - 189ms
-      - 🇺🇸_美国 (48) - 200ms
-      - 🇺🇸_美国 (51) - 56ms
-      - 🇺🇸_美国 (53) - 275ms
-      - 🇺🇸_美国 (57) - 182ms
-      - 🇺🇸_美国 (61) - 264ms
-      - 🇺🇸_美国 (62) - 260ms
-      - 🇺🇸_美国 (63) - 197ms
-      - 🇺🇸_美国 (64) - 216ms
-      - 🇺🇸_美国 (65) - 190ms
-      - 🇺🇸_美国 (66) - 98ms
-      - 🇺🇸_美国 (67) - 101ms
-      - 🇺🇸_美国 (72) - 297ms
-      - 🇺🇸_美国 (73) - 112ms
-      - 🇺🇸_美国 (74) - 192ms
-      - 🇺🇸_美国 (77) - 222ms
-      - 🇨🇦_加拿大 (7) - 192ms
-      - 🇺🇸_美国 (83) - 191ms
-      - 🇨🇦_加拿大 (9) - 194ms
-      - 🇺🇸_美国 (98) - 99ms
-      - 🇺🇸_美国 (125) - 189ms
-      - 🇺🇸_美国 (135) - 268ms
-      - 🇺🇸_美国 (137) - 185ms
-      - 🇺🇸_美国 (145) - 195ms
-      - 🇺🇸_美国 (148) - 194ms
-      - 🇺🇸_美国 (149) - 190ms
-      - 🇺🇸_美国 (155) - 191ms
-      - 🇺🇸_美国 (160) - 256ms
-      - 🇺🇸_美国 (170) - 251ms
-      - 🇺🇸_美国 (176) - 263ms
-      - 🇺🇸_美国 (177) - 239ms
-      - 🇺🇸_美国 (182) - 262ms
-      - 🇨🇦_加拿大 (18) - 195ms
-      - 🇨🇦_加拿大 (21) - 197ms
-      - 🇨🇦_加拿大 (33) - 199ms
-      - 🇺🇸_美国 (183) - 186ms
-      - 🇨🇦_加拿大 (45) - 206ms
-      - 🇨🇦_加拿大 (50) - 203ms
-      - 🇺🇸_美国 (186) - 248ms
-      - 🇨🇦_加拿大 (61) - 213ms
-      - 🇨🇦_加拿大 (66) - 197ms
-      - Canada - 228ms
-      - USA - 79ms
-      - United+States - 99ms
-      - 🇲🇽MX_1|2.5MB/s - 220ms
-      - 🇳🇱NL_6|1.5MB/s - 83ms
-      - 🇩🇪DE_35|3.0MB/s - 74ms
-      - United+States - 133ms
-      - vless-162.159.152.205 - 98ms
-      - United States - 205ms
-      - United States - 288ms
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 93ms"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #3 - 66ms"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2... #2 - 104ms"
-      - 🇺🇸US_2|1.0MB/s - 129ms
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #1 - 309ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #2 - 311ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #5 - 314ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #6 - 315ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #9 - 308ms"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #20 - 312ms"
-      - 🇺🇸[www.v2nodes.com] ss-US-1626... - 264ms
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 173ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 185ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #6 - 266ms"
-      - "🇸🇬[www.v2nodes.com] trojan-SG-... #1 - 83ms"
-      - 🇺🇸US_10|1.5MB/s - 193ms
-      - 🇺🇸US_11|4.1MB/s - 186ms
-      - 🇨🇦CA_2|3.3MB/s - 255ms
-      - 🇺🇸US_14|1.2MB/s - 135ms
-      - 🇺🇸US_19|1.1MB/s - 135ms
-      - 🇺🇸US_30|1.4MB/s - 252ms
-      - "🇨🇦 加拿大 | CAN #1 - 195ms"
-      - 🇺🇸 美国 | USA 5 - 254ms
-      - 🇺🇸 美国 | USA 7 - 327ms
-      - 🇺🇸 美国 | USA 13 - 265ms
-      - 🇺🇸 美国 | USA 14 - 186ms
-      - United States/Chicago [GH:SoliSpirit/v2ray-configs] - 157ms
-      - "🇬🇧[www.v2nodes.com] ss-GB-1625... #1 - 104ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 284ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 325ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #6 - 194ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #8 - 241ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #9 - 205ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #10 - 301ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #11 - 221ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #12 - 288ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #13 - 178ms"
-      - "🇺🇸[www.v2nodes.com] ss-US-1626... #14 - 206ms"
-      - 🇺🇸 美国 | USA - 138ms
-      - 🇺🇸 美国 | USA 2 - 245ms
-      - 🇺🇸 美国 | USA 5 - 332ms
-      - 🇺🇸 美国 | USA 7 - 186ms
-      - 🇺🇸 美国 | USA 10 - 314ms
-      - 🇨🇦[www.v2nodes.com] ss-CA-1625... - 193ms
-      - 🇲🇽 墨西哥 | MEX - 284ms
-      - 🇺🇸 美国 | USA 2 - 244ms
-      - 🇺🇸 美国 | USA 10 - 230ms
-      - UN【高速节点：https://vip.a3f.xyz】50 - 331ms
-      - UN【高速节点：https://vip.a3f.xyz】103 - 192ms
-      - UN【高速节点：https://vip.a3f.xyz】113 - 217ms
-      - UN【高速节点：https://vip.a3f.xyz】234 - 262ms
-      - UN【高速节点：https://vip.a3f.xyz】262 - 239ms
-      - 🇺🇸US_12|2.4MB/s - 188ms
-      - 🇺🇸 美国 | USA 6 - 342ms
-      - 🇺🇸 美国 | USA 11 - 267ms
-      - 🇺🇸 美国 | USA 16 - 283ms
-      - "🇺🇸 美国 | USA #19 - 181ms"
-      - 🇺🇸 美国 | USA 23 - 137ms
-      - "🇺🇸 美国 | USA #25 - 203ms"
+      - 乌克兰 V2CROSS.COM - 255ms
+      - 美国 V2CROSS.COM - 188ms
+      - 美国 V2CROSS.COM - 190ms
+      - 丹麦 V2CROSS.COM - 132ms
+      - 美国+ - 254ms
+      - 伊朗+V2CROSS.COM - 223ms
+      - "美国 V2CROSS.COM - 190ms #2"
+      - vless-162.159.152.205 - 103ms
+      - 🇺🇸US_1|2.3MB/s - 322ms
+      - 🇺🇸US_2|1.2MB/s - 189ms
+      - 🇺🇸US_5|1.2MB/s - 131ms
+      - 🇺🇸US_6|1.7MB/s - 132ms
+      - 🇺🇸US_7|2.0MB/s - 135ms
+      - 🇺🇸US_8|1.1MB/s - 133ms
+      - 🇨🇦CA_1|1021KB/s - 272ms
+      - 🇺🇸US_9|2.0MB/s - 350ms
+      - 🇺🇸US_11|1.4MB/s - 188ms
+      - 🇨🇦CA_2|1.4MB/s - 195ms
+      - 🇺🇸US_12|1.5MB/s - 184ms
+      - 🇨🇦CA_3|2.0MB/s - 258ms
+      - 🇺🇸US_19|3.0MB/s - 192ms
+      - EUA - 313ms
+      - United States - 181ms
+      - vless-medium.com - 79ms
+      - 🇸🇬[www.v2nodes.com] vless-SG-2... - 81ms
+      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 69ms"
+      - 🇨🇦[www.v2nodes.com] ss-CA-1626... - 193ms
+      - "🇨🇦[www.v2nodes.com] ss-CA-1626... #1 - 196ms"
+      - "🇨🇦CA_2|1.4MB/s - 195ms #2"
+      - 🇨🇦CA_1|2.2MB/s - 196ms
+      - "🇨🇦[www.v2nodes.com] ss-CA-1625... #3 - 196ms"
+      - 🇨🇦[www.v2nodes.com] ss-CA-1538... - 235ms
+      - 🇬🇧[www.v2nodes.com] ss-GB-1626... - 110ms
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #3 - 316ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #4 - 314ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #5 - 321ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #8 - 308ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #12 - 316ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #14 - 313ms"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #20 - 319ms"
+      - 🇺🇸[www.v2nodes.com] ss-US-1626... - 188ms
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #1 - 236ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 262ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 233ms"
+      - "🇸🇬[www.v2nodes.com] trojan-SG-... #1 - 103ms"
+      - 加拿大2|@ripaojiedian - 268ms
+      - 加拿大3|@ripaojiedian - 257ms
+      - "🇨🇦 加拿大 | CAN #3 - 195ms"
+      - 🇺🇸US_1|1.6MB/s - 185ms
+      - "🇺🇸 美国 | USA #11 - 233ms"
+      - 🇺🇸US_3|3.3MB/s - 189ms
+      - 🇺🇸US_7|3.3MB/s - 183ms
+      - 🇺🇸US_10|1.2MB/s - 189ms
+      - 🇨🇦CA_5|1.1MB/s - 260ms
+      - 🇨🇦CA_6|1.4MB/s - 260ms
+      - 🇨🇦CA_8|2.2MB/s - 258ms
+      - 🇨🇦CA_9|1.6MB/s - 272ms
+      - "🇺🇸 美国 | USA #7 - 186ms"
+      - "🇨🇦 加拿大 | CAN #5 - 201ms"
+      - 🇨🇦 加拿大 | CAN 7 - 270ms
+      - 🇨🇦 加拿大 | CAN 8 - 256ms
+      - 🇺🇸 美国 | USA - 184ms
+      - 🇺🇸 美国 | USA 2 - 139ms
+      - 🇺🇸 美国 | USA 4 - 233ms
+      - 🇺🇸 美国 | USA 5 - 252ms
+      - 🇺🇸 美国 | USA 6 - 257ms
+      - 🇺🇸 美国 | USA 10 - 190ms
+      - 🇺🇸 美国 | USA 15 - 231ms
+      - 🇺🇸 美国 | USA 16 - 126ms
+      - 🇺🇸 美国 | USA 17 - 186ms
+      - "🇨🇦 加拿大 | CAN #8 - 259ms"
+      - vless-e33xr.qzz.io - 85ms
+      - アメリカ - 69ms
+      - United States/San Francisco [TG] - 89ms
+      - "United States/San Francisco [TG] #2 - 74ms"
+      - "United States/San Francisco [TG] #4 - 72ms"
+      - United States/Chicago [GH:barry-far/V2ray-config] - 215ms
+      - United States/Phoenix [GH:barry-far/V2ray-config] - 136ms
+      - "🇨🇦[www.v2nodes.com] ss-CA-1625... #3 - 194ms"
+      - 🇺🇸US_4|1.8MB/s - 262ms
+      - "🇲🇽 墨西哥 | MEX #1 - 224ms"
+      - 🇺🇸US_6|2.4MB/s - 328ms
+      - 🇺🇸US_8|1.4MB/s - 137ms
+      - 🇨🇦CA_2|3.3MB/s - 261ms
+      - 🇺🇸US_12|1.7MB/s - 135ms
+      - 🇺🇸 美国 | USA 2 - 184ms
+      - 🇨🇦CA_5|2.1MB/s - 336ms
+      - 🇺🇸US_25|1.8MB/s - 194ms
+      - 🇨🇦CA_6|1.8MB/s - 259ms
+      - "🇺🇸 美国 | USA 4 - 233ms #2"
+      - 🇺🇸 美国 | USA 5 - 231ms
+      - 🇺🇸 美国 | USA 8 - 242ms
+      - "🇨🇦[www.v2nodes.com] ss-CA-1626... - 193ms #2"
+      - "🏳[www.v2nodes.com] ss- #18 - 265ms"
+      - 🇺🇸US_3|1.5MB/s - 309ms
+      - 🇺🇸US_4|1.6MB/s - 187ms
+      - 🇺🇸US_8|2.0MB/s - 333ms
+      - 🇨🇦 加拿大 | CAN - 260ms
+      - 🇬🇧 英国 | GBR 2 - 144ms
+      - "🇺🇸 美国 | USA #2 - 182ms"
+      - 🇺🇸 美国 | USA 3 - 271ms
+      - 🇺🇸 美国 | USA 4 - 185ms
+      - 🇺🇸 美国 | USA 11 - 347ms
+      - "🇨🇦 加拿大 | CAN #1 - 259ms"
+      - "🇸🇬[www.v2nodes.com] vless-SG-2... #1 - 97ms"
+      - "🇨🇦[www.v2nodes.com] ss-CA-1625... #2 - 198ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #2 - 191ms"
+      - "🇺🇸[www.v2nodes.com] ss-US-1626... #3 - 184ms"
+      - 🇺🇸US_6|2.0MB/s - 190ms
+      - 🇺🇸US_12|1.3MB/s - 136ms
+      - 🇨🇦CA_1|1.3MB/s - 259ms
+      - 🇺🇸US_22|1.3MB/s - 193ms
+      - 🇨🇦 加拿大 | CAN 4 - 256ms
+      - 🇨🇦 加拿大 | CAN 6 - 262ms
+      - 🇨🇦 加拿大 | CAN 9 - 264ms
+      - "🇺🇸 美国 | USA #2 - 184ms"
+      - 🇺🇸 美国 | USA 3 - 231ms
+      - 🇺🇸 美国 | USA 4 - 314ms
+      - 🇺🇸 美国 | USA 6 - 235ms
+      - "🇺🇸 美国 | USA #8 - 245ms"
+      - 🇺🇸 美国 | USA 17 - 306ms
+      - US【高速节点：https://vip.a3f.xyz】6 - 235ms
+      - CA【高速节点：https://vip.a3f.xyz】9 - 260ms
+      - UN【高速节点：https://vip.a3f.xyz】110 - 193ms
+      - UN【高速节点：https://vip.a3f.xyz】115 - 103ms
+      - UN【高速节点：https://vip.a3f.xyz】119 - 187ms
+      - UN【高速节点：https://vip.a3f.xyz】147 - 188ms
+      - UN【高速节点：https://vip.a3f.xyz】148 - 260ms
+      - UN【高速节点：https://vip.a3f.xyz】149 - 269ms
+      - UN【高速节点：https://vip.a3f.xyz】152 - 264ms
+      - UN【高速节点：https://vip.a3f.xyz】176 - 198ms
+      - UN【高速节点：https://vip.a3f.xyz】177 - 201ms
+      - UN【高速节点：https://vip.a3f.xyz】179 - 232ms
+      - CA【高速节点：https://vip.a3f.xyz】194 - 197ms
+      - CA【高速节点：https://vip.a3f.xyz】211 - 260ms
+      - CA【高速节点：https://vip.a3f.xyz】215 - 261ms
+      - UN【高速节点：https://vip.a3f.xyz】221 - 262ms
+      - UN【高速节点：https://vip.a3f.xyz】242 - 194ms
+      - UN【高速节点：https://vip.a3f.xyz】244 - 239ms
+      - UN【高速节点：https://vip.a3f.xyz】253 - 289ms
+      - UN【高速节点：https://vip.a3f.xyz】264 - 277ms
+      - UN【高速节点：https://vip.a3f.xyz】285 - 245ms
+      - 🇺🇸US_11|2.7MB/s - 241ms
+      - 🇨🇦 加拿大 | CAN 2 - 258ms
+      - 🇲🇽 墨西哥 | MEX 2 - 289ms
+      - "🇺🇸 美国 | USA #4 - 205ms"
+      - 🇺🇸 美国 | USA 11 - 191ms
+      - 🇺🇸 美国 | USA 14 - 230ms
+      - 🇺🇸US_4|2.1MB/s - 131ms
 rules:
   - MATCH,Proxy
